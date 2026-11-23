@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -214,7 +214,7 @@ svg text{font-size:10px}
 .n{text-align:right;font-family:var(--sans);white-space:nowrap;color:#141412}
 .bars{margin:14px 0 26px;font-family:var(--sans);font-size:12px;max-width:640px}
 .bars .r{display:grid;grid-template-columns:120px 1fr 110px;gap:12px;align-items:center;margin:7px 0}
-.bars .bar{height:12px;background:#dcd4c6;position:relative}
+.bars .bar{height:12px;background:#ecd6c3;position:relative}
 .bars .bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#6f6a62,#141412)}
 .bars .bar i.d{background:linear-gradient(90deg,#9b4a22,#8c4a2f)}
 .bars .v{text-align:right;color:#141412}
@@ -338,7 +338,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -377,7 +377,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Metals, Energy &amp; Strategic Materials</a></div>
   <div class="brief-head">
     <h1>Platinum Group Metals</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Institutional: daily valuation, exit in days, standard custody. Not a view on return.">Σ5</span><span class="n">Institutional</span><div class="m">Physical metal · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Institutional: daily valuation, exit in days, standard custody. Not a view on return.">Σ5</span><span class="n">Institutional</span><div class="m">Physical metal · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">Origins</div>South Africa · Russia · Zimbabwe</div>
@@ -403,10 +403,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
-  <p class="regime">Sharp correction: platinum a third below its January peak, palladium through $1,000.<sup class="r"><a href="#s32">32</a></sup><span class="c c-m">Med</span></p>
-  <p class="since">Platinum was $1,535 on 10 November, down 9% on the month and 33% in 2026 after a 121% rise in 2025; the January record was $2,924. Palladium fell 19% in October, traded below $1,000 early in November and recovered to $1,058 on 11 November, down 29% on the year. Valterra's H1 basket was $2,801 (+85%); its Q3 refined output fell 41% on maintenance and stock counts with guidance of 3.0–3.4 Moz unchanged.<sup class="r"><a href="#s32">32</a></sup><sup class="r"><a href="#s33">33</a></sup></p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">Rout extended: platinum near $1,290, its lowest since mid-2025, and palladium back below $900, in the week WPIC's first 2027 forecast showed a return to deficit.<sup class="r"><a href="#s34">34</a> <a href="#s35">35</a> <a href="#s36">36</a></sup><span class="c c-m">Med</span></p>
+  <p class="since">Platinum fell 4.3% on 20 November to about $1,290, its lowest since mid-June 2025, from $1,535 on 10 November; it is about 21% lower on the month and 15% on the year.<sup class="r"><a href="#s34">34</a></sup><sup class="r"><a href="#s35">35</a></sup> Palladium fell 2.8% to $893, its lowest in about 19 months, from $1,058 on 11 November.<sup class="r"><a href="#s35">35</a></sup> On 18 November WPIC's third-quarter Platinum Quarterly put 2026 at a surplus of 468 koz and gave a first forecast for 2027 of a 279 koz deficit, with above-ground stocks falling to 1.81 Moz, just under three months of demand; the third quarter itself was a 110 koz deficit as South African mine output fell.<sup class="r"><a href="#s36">36</a></sup><sup class="r"><a href="#s37">37</a></sup></p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ5</h2>
   <div class="why">
     <div><p>Platinum and palladium have twice-daily LBMA benchmark auctions, administered by ICE Benchmark Administration since 1 July 2026, plus NYMEX futures and physically backed ETFs. Spot liquidity is thinner than gold or silver, and rhodium has no exchange benchmark. Custody is standard; supply is concentrated in South Africa and Russia.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -565,7 +565,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s29"><b>LBMA</b>, "LBMA Precious Metal Prices", platinum and palladium benchmarks set twice daily in auctions administered by ICE Benchmark Administration. <a href="https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices" target="_blank">lbma.org.uk</a> <span class="c c-h">High</span></li>
 <li id="s30"><b>Nasdaq / LBMA</b>, "LBMA Precious Metals market volumes, June–August 2026, and their significance", platinum spot turnover −49% on the equivalent 2025 period; swaps/forwards +21%. <a href="https://www.nasdaq.com/articles/data/lbma-precious-metals-market-volumes-june-august-2026-and-their-significance" target="_blank">nasdaq.com</a> <span class="c c-m">Med</span></li>
 <li id="s31"><b>Wikipedia</b>, "London bullion market", accessed 23 Oct 2026, spot settlement convention. <a href="https://en.wikipedia.org/wiki/London_bullion_market" target="_blank">en.wikipedia.org</a> <span class="c c-m">Med</span></li>
- <li id="s32"><b>Trading Economics</b>, Platinum $1,534.90 on 10 Nov 2026, −9.37% m/m, ATH $2,923.70 Jan 2026; palladium $1,058 on 11 Nov, −28.8% y/y. <a href="https://tradingeconomics.com/commodity/platinum" target="_blank">tradingeconomics.com</a> <span class="c c-m">Med</span></li> <li id="s33"><b>Valterra Platinum</b>, Interim Results 2026 (basket $2,801; Pt avg $2,060, Pd $1,560); Q3 production report 23 Oct 2026 via Strategic Metals Invest. <a href="https://www.marketscreener.com/news/valterra-platinum-interim-results-2026-ce7f51d2dc8df323" target="_blank">marketscreener.com</a> <span class="c c-m">Med</span></li> </ol></details>
+ <li id="s32"><b>Trading Economics</b>, Platinum $1,534.90 on 10 Nov 2026, −9.37% m/m, ATH $2,923.70 Jan 2026; palladium $1,058 on 11 Nov, −28.8% y/y. <a href="https://tradingeconomics.com/commodity/platinum" target="_blank">tradingeconomics.com</a> <span class="c c-m">Med</span></li> <li id="s33"><b>Valterra Platinum</b>, Interim Results 2026 (basket $2,801; Pt avg $2,060, Pd $1,560); Q3 production report 23 Oct 2026 via Strategic Metals Invest. <a href="https://www.marketscreener.com/news/valterra-platinum-interim-results-2026-ce7f51d2dc8df323" target="_blank">marketscreener.com</a> <span class="c c-m">Med</span></li> <li id="s34"><b>Trading Economics</b>, "Platinum", 20 Nov 2026. $1,289.60, −4.30% on the day; −21.17% on the month; −14.81% on the year. Data vendor. <a href="https://tradingeconomics.com/commodity/platinum" target="_blank">tradingeconomics.com</a> <span class="c c-m">Med</span></li> <li id="s35"><b>CEO Economy</b>, "Precious metals week: platinum and palladium join gold and silver in a broad rout", 21 Nov 2026. Citing Trading Economics: platinum about $1,290, lowest since mid-June 2025; palladium −2.8% to $893, lowest in about 19 months. <a href="https://ceoeconomy.com/article/precious-metals-week-nov-21-2026-platinum-palladium-gold-silver" target="_blank">ceoeconomy.com</a> <span class="c c-m">Med</span></li> <li id="s36"><b>SMM</b>, "Global Platinum Market Forecast to Return to 279,000-Ounce Deficit in 2027 as South African Supply Weakens", 19 Nov 2026. WPIC, 18 November: 2026 surplus 468,000 oz; 2027 deficit 279,000 oz; spot −3.4% to about $1,382 on 18 November. <a href="https://news.metal.com/newscontent/M77NMPLZ7IUDM3ZDCF35P4TETEKY23CRGURSQAQ-global-platinum-market-forecast-to-return-to-279000-ounce-deficit-in-2027-as-south-african-supply-weakens" target="_blank">news.metal.com</a> <span class="c c-h">High</span></li> <li id="s37"><b>Skillings Mining Review</b>, "WPIC forecasts 279,000-ounce platinum deficit", Nov 2026. From the WPIC release of 18 November: above-ground stocks 1.81 Moz by end-2027, just under three months of demand; Q3 2026 deficit 110,000 oz. <a href="https://www.skillings.net/wpic-forecasts-279000-ounce-platinum-deficit/" target="_blank">skillings.net</a> <span class="c c-m">Med</span></li> </ol></details>
   <div class="note"><b>Changes in this refresh, 19 Oct 2026.</b> Brief: date, regime and "Since last update" rewritten around WPIC's 9 September report, which the 5 October brief had missed; that stale deficit claim is corrected in Section I. Intro and headline figures: 2025 deficit 1,082 → 1,440 koz; "surplus from 2027" replaced by the 2026 surplus forecast. Section I: balance table restated to the September series with Q1 and Q2 2026 rows; stock cards and the 2026 demand paragraph rebuilt from the primary table; price paragraph added; January-high venue discrepancy logged. Section III: jewellery, industrial, hydrogen and investment rows updated; palladium balance dispute (JM vs Heraeus/SFA) recorded. Section V: Hormuz and five-year-deficit assumptions downgraded to Low; AI demand leg added at Low. Section VI: next report date, GFEX and lease-rate notes. Sources 19–27 added; 38 new sourced figures.</div>
 </section>
 

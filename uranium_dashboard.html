@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -216,11 +216,11 @@ svg text{font-size:10px}
 .n{text-align:right;font-family:var(--sans);white-space:nowrap}
 .bars{margin:14px 0 26px;font-family:var(--sans);font-size:12px;max-width:640px}
 .bars .r{display:grid;grid-template-columns:120px 1fr 120px;gap:12px;align-items:center;margin:7px 0}
-.bars .bar{height:10px;background:#faf7f0;position:relative}
+.bars .bar{height:10px;background:#fff7f0;position:relative}
 .bars .bar i{position:absolute;left:0;top:0;bottom:0;background:#141412}
 .bars .v{text-align:right}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 26px}
-.card{background:#faf7f0;padding:14px 16px;border-top:2px solid #141412}
+.card{background:#fff7f0;padding:14px 16px;border-top:2px solid #141412}
 .card .v{font-family:var(--sans);font-size:22px;font-weight:600}
 .card .l{font-size:13px;color:#6f6a62}
 @media(max-width:860px){
@@ -339,7 +339,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -378,7 +378,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Metals, Energy &amp; Strategic Materials</a></div>
   <div class="brief-head">
     <h1>Uranium</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: physical trust (U3O8 in licensed storage) · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: physical trust (U3O8 in licensed storage) · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">Origins</div>Kazakhstan (c. 40% of mine supply) · Canada · Namibia · Australia · Uzbekistan · Russia (conversion and enrichment)</div>
@@ -404,10 +404,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
-  <p class="regime">Spot has sat at $89–90/lb for three weeks while the long-term contract price holds at $97, its highest since 2007; the physical trust trades at a 13% discount to the uranium it holds.<sup class="r"><a href="#s1">1</a></sup><span class="c c-h">High</span></p>
-  <p class="since">Cameco's month-end indicators for 30 October were $91.55 spot and $98.00 long-term, the latter a record after passing the 2007 high in August; spot has held $83–90 since the January spike to $101. Spot volumes rose 26% in the first nine months. Kazatomprom realised $67.88/lb in H1, 21% below spot, with acid shortages; Cameco's Q3 noted the May flooding at McArthur River.<sup class="r"><a href="#s13">13</a></sup><sup class="r"><a href="#s14">14</a></sup></p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">Spot unmoved at $90 and term prices at a record $98–99, but the listed vehicles have broken away: the physical trust closed 20% below the value of the uranium it holds.<sup class="r"><a href="#s15">15</a></sup><span class="c c-m">Med</span></p>
+  <p class="since">Spot was $90.02/lb on 20 November; TradeTech's long-term price was $99.00 at end-October, the highest in nominal terms in a series that starts in 1996.<sup class="r"><a href="#s15">15</a></sup> The trust closed at $17.22 on 20 November against a net asset value of $21.60, a 20.3% discount, up from 15.2% on 15 November and about 13% at the last update; Yellow Cake trades about 24% below its own.<sup class="r"><a href="#s15">15</a></sup><sup class="r"><a href="#s16">16</a></sup> That is wider than the 10–15% range cited in the grade rationale below. Cameco has narrowed 2026 production guidance to 19.5–20.5 Mlb, and KHNP opened a tender for about 15.6 Mlb over 2028–2037, with bids due 28 December.<sup class="r"><a href="#s15">15</a></sup></p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ4</h2>
   <div class="why">
     <div><p>An individual cannot hold uranium: it is licensed material, stored only at converters' facilities in Canada, France and the United States. But a listed closed-end trust holds 82 million pounds there and prices it daily, so exposure is a brokerage trade with full transparency on what is owned. The grade stops at Σ4 because the trust's unit can trade 10–15% away from the metal it holds, because the published spot price is a consultants' estimate from a thin market, and because the material is subject to export control and, for Russian-origin supply, sanction.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -502,7 +502,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <li id="s10"><b>Sprott</b>, "Sprott Physical Uranium Trust", fund statistics as of 16 Oct 2026 close: NAV US$21.61/unit; market price US$18.81; discount −12.95%; 81,697,348 lb U3O8; Q3 2026 63 discount days, 0 premium days; MER 0.71%; 0.2367 lb per unit. <a href="https://sprott.com/investment-strategies/physical-commodity-funds/uranium/" target="_blank">sprott.com</a> <span class="c c-h">High</span></li>
 <li id="s11"><b>Uranium Unleashed</b>, "The Long-Term Price Hits an 18-Year High", 18 Oct 2026, spot $89.70/lb on three transactions in the week to 10 Oct; mid-term $91; long-term $97; SPUT discount arithmetic (~$14/lb below spot). Secondary, citing Sprott and FNArena. <a href="https://uraniumunleashed.substack.com/p/the-long-term-price-hits-an-18-year" target="_blank">uraniumunleashed.substack.com</a> <span class="c c-m">Med</span></li>
 <li id="s12"><b>Sprott</b>, "Sprott Physical Uranium Trust" (US site), units trade in US and Canadian dollars and can be bought or sold like any equity through brokers; units outstanding; historical premium/discount series. <a href="https://www.sprottusa.com/api-update/investment-strategies/physical-commodity-funds/uranium/" target="_blank">sprottusa.com</a> <span class="c c-h">High</span></li>
- <li id="s13"><b>Cameco</b>, Uranium price, month-end indicators: 30 Sep 2026 $89.63 / $96.50; 30 Oct 2026 $91.55 / $98.00. <a href="https://www.cameco.com/invest/markets/uranium-price" target="_blank">cameco.com</a> <span class="c c-h">High</span></li> <li id="s14"><b>Kazatomprom</b>, 3Q26 Operations and Trading Update: spot volumes +26% to 39.7 Mlb Jan–Sep; average weekly spot $86.55; quarterly high $90.10. <a href="https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda" target="_blank">kazatomprom.kz</a> <span class="c c-h">High</span></li> </ol></details>
+ <li id="s13"><b>Cameco</b>, Uranium price, month-end indicators: 30 Sep 2026 $89.63 / $96.50; 30 Oct 2026 $91.55 / $98.00. <a href="https://www.cameco.com/invest/markets/uranium-price" target="_blank">cameco.com</a> <span class="c c-h">High</span></li> <li id="s14"><b>Kazatomprom</b>, 3Q26 Operations and Trading Update: spot volumes +26% to 39.7 Mlb Jan–Sep; average weekly spot $86.55; quarterly high $90.10. <a href="https://www.kazatomprom.kz/en/media/view/operatsionnie_rezultati_deyatelnosti_ao_nak_kazatomprom_za_3i_kvartal_2026_goda" target="_blank">kazatomprom.kz</a> <span class="c c-h">High</span></li> <li id="s15"><b>Discovery Alert</b>, "Why Uranium Stocks Have Halved While Spot Holds Near US$90/lb", 20 Nov 2026. Citing Uranium This Week, TradeTech, Sprott and Energy Intelligence: spot $90.02; TradeTech long-term $99.00; trust $17.22 against NAV $21.60 (20.27% discount); Yellow Cake about 24.4%; Cameco guidance; KHNP tender. Secondary compilation. <a href="https://discoveryalert.com/analysis/uranium-stocks-spot-price-selloff-november-2026/" target="_blank">discoveryalert.com</a> <span class="c c-m">Med</span></li> <li id="s16"><b>Yellowcake Analytics</b>, "Sprott Physical Uranium Trust NAV and discount to NAV", 15 Nov 2026. From Sprott daily disclosure: NAV $21.62 per unit, market price $18.34, discount 15.18%. Data aggregator. <a href="https://www.yellowcakeanalytics.com/sprott" target="_blank">yellowcakeanalytics.com</a> <span class="c c-m">Med</span></li> </ol></details>
 </section>
 
 </details>

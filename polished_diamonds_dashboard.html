@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -209,8 +209,8 @@ svg text{font-size:10px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ctl{transition:none}}
 
 /* carried from the source page, re-coloured */
-.metrics{display:grid;grid-template-columns:repeat(4, 1fr);gap:0;border-top:1px solid #141412;border-bottom:1px solid #dcd4c6;margin-bottom:12px}
-.metric{padding:22px 24px 22px 0;border-right:1px solid #dcd4c6;position:relative}
+.metrics{display:grid;grid-template-columns:repeat(4, 1fr);gap:0;border-top:1px solid #141412;border-bottom:1px solid #ecd6c3;margin-bottom:12px}
+.metric{padding:22px 24px 22px 0;border-right:1px solid #ecd6c3;position:relative}
 .metric:last-child{border-right:none}
 .metric .label{font-family:var(--sans);font-size:10.5px;text-transform:uppercase;letter-spacing:0.18em;color:#6f6a62;margin-bottom:12px}
 .metric .value{font-family:var(--sans);font-weight:500;font-size:26px;letter-spacing:0;line-height:1;display:flex;align-items:baseline;gap:6px;color:var(--bronze-lo)}
@@ -227,12 +227,12 @@ svg text{font-size:10px}
 .dir.headwind::before{content:"▼ "}
 .dir.mixed::before{content:"◆ "}
 /* ===== Mine Closure Watch (Structural Dynamics supporting panel) ===== */
-  .mine-watch{margin-top:24px;border:1px solid #dcd4c6;border-left:3px solid #a8825a;background:#faf7f0;padding:20px 22px}
+  .mine-watch{margin-top:24px;border:1px solid #ecd6c3;border-left:3px solid #a8825a;background:#fff7f0;padding:20px 22px}
 .mine-watch .mw-label{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#a8825a;margin-bottom:8px}
 .mine-watch .mw-title{font-family:var(--sans);font-size:14px;font-weight:600;color:#141412;margin-bottom:8px;letter-spacing:0.01em}
 .mine-watch .mw-intro{font-family:var(--sans);font-size:12px;color:#6f6a62;line-height:1.65;margin-bottom:4px}
 .mine-watch .mw-intro strong{color:#141412}
-.mine-row-watch{padding:14px 0;border-bottom:1px solid #dcd4c6}
+.mine-row-watch{padding:14px 0;border-bottom:1px solid #ecd6c3}
 .mine-row-watch:last-of-type{border-bottom:none;padding-bottom:2px}
 .mine-row-watch .mr-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:7px}
 .mine-row-watch .mr-name{font-family:var(--sans);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:#141412}
@@ -249,10 +249,10 @@ svg text{font-size:10px}
 .mine-status .ast{margin-right:6px;vertical-align:0px}
 /* Make the metric .value flex layout play nicely with the badge */
   .metric .value .conf{margin-left:8px;align-self:center}
-.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border:1px solid #dcd4c6;background:#faf7f0}
-.col{padding:28px 30px;border-right:1px solid #dcd4c6}
+.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border:1px solid #ecd6c3;background:#fff7f0}
+.col{padding:28px 30px;border-right:1px solid #ecd6c3}
 .col:last-child{border-right:none}
-.panel-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #dcd4c6}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #ecd6c3}
 .panel-head h2{font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:0.02em;text-transform:uppercase}
 .panel-head .tag-line{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.15em;color:#6f6a62}
 .prod-chart{width:100%;max-width:728px;height:auto;aspect-ratio:700 / 240;display:block;margin:0 auto}
@@ -262,8 +262,8 @@ svg text{font-size:10px}
 .legend-dot.lab{background:#3f6470}
 tbody td .country{font-family:var(--sans);font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:0.02em}
 tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-align:middle;margin-left:8px}
-.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #dcd4c6}
-.price-cell{padding:18px 18px 18px 0;border-right:1px solid #dcd4c6;border-bottom:1px solid #dcd4c6}
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #ecd6c3}
+.price-cell{padding:18px 18px 18px 0;border-right:1px solid #ecd6c3;border-bottom:1px solid #ecd6c3}
 .price-cell:nth-child(even){padding-left:18px;padding-right:0;border-right:none}
 .price-cell:nth-last-child(-n+2){border-bottom:none}
 .price-cell .ptype{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.18em;color:#6f6a62;margin-bottom:6px}
@@ -273,8 +273,8 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .price-cell .amount{font-family:var(--sans);font-weight:400;font-size:22px;letter-spacing:-0.02em;line-height:1}
 .price-cell .delta{font-family:var(--sans);font-size:11px;color:#8c4a2f;margin-top:6px;letter-spacing:0.02em}
 .price-cell .delta.pos{color:#3f6b47}
-.compare-bar{margin-top:20px;padding:18px;background:#faf7f0;border-left:3px solid #a8825a}
-.compare-bar .ct{font-family:var(--sans);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.02em;color:#141412;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #dcd4c6}
+.compare-bar{margin-top:20px;padding:18px;background:#fff7f0;border-left:3px solid #a8825a}
+.compare-bar .ct{font-family:var(--sans);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.02em;color:#141412;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #ecd6c3}
 .compare-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-family:var(--sans);font-size:12px}
 .compare-row:last-child{margin-bottom:0}
 .compare-row .lbl{width:80px;color:#6f6a62}
@@ -284,14 +284,14 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .compare-row .fill.lab{background:#3f6470}
 .compare-row .val{width:110px;text-align:right;font-weight:500}
 .mfg-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.mfg-card{border:1px solid #dcd4c6;padding:20px;background:#faf7f0}
+.mfg-card{border:1px solid #ecd6c3;padding:20px;background:#fff7f0}
 .mfg-card .country-name{font-family:var(--sans);font-size:16px;font-weight:500;letter-spacing:0.02em;text-transform:uppercase;margin-bottom:4px}
 .mfg-card .role{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.18em;color:#a8825a;margin-bottom:14px}
-.mfg-stat{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #dcd4c6;font-family:var(--sans);font-size:12px;gap:10px}
+.mfg-stat{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #ecd6c3;font-family:var(--sans);font-size:12px;gap:10px}
 .mfg-stat .k{color:#6f6a62;flex:1}
 .mfg-stat .v{font-weight:500;text-align:right}
-.retail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #dcd4c6}
-.retail-card{padding:22px;border-right:1px solid #dcd4c6;border-bottom:1px solid #dcd4c6;background:#faf7f0}
+.retail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #ecd6c3}
+.retail-card{padding:22px;border-right:1px solid #ecd6c3;border-bottom:1px solid #ecd6c3;background:#fff7f0}
 .retail-card:nth-child(even){border-right:none}
 .retail-card:nth-last-child(-n+2){border-bottom:none}
 .retail-card .pct{font-family:var(--sans);font-weight:400;font-size:40px;letter-spacing:-0.03em;line-height:1;color:#141412}
@@ -299,10 +299,10 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .retail-card .desc{font-family:var(--sans);font-size:12px;color:#141412;margin-top:10px;line-height:1.5}
 .retail-card .src{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.15em;color:#6f6a62;margin-top:14px}
 /* ===== Mine list (expandable) ===== */
-  .mine-tile:hover{background:#faf7f0 !important}
-.mine-tile.active{background:#faf7f0 !important}
-.mine-country-name{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.04em;color:#141412;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid #dcd4c6}
-.mine-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #dcd4c6;align-items:baseline}
+  .mine-tile:hover{background:#fff7f0 !important}
+.mine-tile.active{background:#fff7f0 !important}
+.mine-country-name{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.04em;color:#141412;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid #ecd6c3}
+.mine-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #ecd6c3;align-items:baseline}
 .mine-row:last-child{border-bottom:none}
 .mine-name{font-family:var(--sans);font-size:11.5px;font-weight:500;color:#141412;flex-shrink:0}
 .mine-meta{font-family:var(--sans);font-size:10px;color:#6f6a62;text-align:right;line-height:1.45}
@@ -345,9 +345,9 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .metrics{grid-template-columns:repeat(2, 1fr)}
 .metric:nth-child(2){border-right:none}
 .layout{grid-template-columns:1fr}
-.col{border-right:none;border-bottom:1px solid #dcd4c6}
+.col{border-right:none;border-bottom:1px solid #ecd6c3}
 .retail-grid{grid-template-columns:1fr}
-.retail-card{border-right:none;border-bottom:1px solid #dcd4c6}
+.retail-card{border-right:none;border-bottom:1px solid #ecd6c3}
 .mfg-grid{grid-template-columns:1fr}
 }
 @media (max-width: 768px) {
@@ -359,12 +359,12 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 /* Card with collapsible markup */
     .mfg-card.mobile-collapsible,
     .news-item.mobile-collapsible{cursor:pointer;position:relative;transition:background 0.15s}
-.mfg-card.mobile-collapsible:hover{background:#faf7f0}
+.mfg-card.mobile-collapsible:hover{background:#fff7f0}
 /* Visual affordance: small "+" sign at top right indicating tap to expand */
     .mfg-card.mobile-collapsible::after,
     .news-item.mobile-collapsible::after{content:"+";position:absolute;top:14px;right:14px;width:22px;height:22px;border:1px solid #a8825a;color:#a8825a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:500;line-height:1;transition:transform 0.25s, background 0.15s}
 .mfg-card.mobile-collapsible.mobile-expanded::after,
-    .news-item.mobile-collapsible.mobile-expanded::after{content:"−";background:#a8825a;color:#faf7f0}
+    .news-item.mobile-collapsible.mobile-expanded::after{content:"−";background:#a8825a;color:#fff7f0}
 /* mfg-card: hide all .mfg-stat rows except the FIRST one when collapsed */
     .mfg-card.mobile-collapsible:not(.mobile-expanded) .mfg-stat:not(:first-of-type){display:none}
 /* Also hide the "role" subhead when collapsed to make it more terse */
@@ -488,7 +488,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -527,7 +527,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Gems &amp; Jewellery</a></div>
   <div class="brief-head">
     <h1>Polished Diamonds</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Specialist: expert appraisal, exit over months through auction or dealers. Not a view on return.">Σ3</span><span class="n">Specialist</span><div class="m">Polished stones · certified · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Specialist: expert appraisal, exit over months through auction or dealers. Not a view on return.">Σ3</span><span class="n">Specialist</span><div class="m">Polished stones · certified · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">What is covered</div>Cut and polished natural diamonds, loose or set, with a grading certificate; the retail and dealer markets that price them; lab-grown as the competing product. Mine supply, sights and tenders under <a href="/rough-diamonds-dashboard" style="border-bottom:1px solid var(--bronze)">Rough Diamonds →</a></div>
@@ -553,10 +553,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
   <p class="regime">A 1 ct natural retails at about $4,200 against $1,000 or less for lab-grown; the US now taxes a polished stone by where it was cut, not mined; and the houses have stayed natural while the mass market went lab-grown. The natural premium is the asset.<sup class="r"><a href="#s1">1</a> <a href="#s2">2</a> <a href="#s3">3</a></sup><span class="c c-h">High</span></p>
-  <p class="since">October reversed the year's gains in small goods: RAPI 0.30 ct −5.5% (still +8.8% in 2026) as listings of that size rose 165% since June, 0.50 ct −2.3%, 1 ct −0.9%, 3 ct +0.9%. November trade has 0.70–1.99 ct soft to stable and 2 ct and above steady; US demand is memo-led in 1–3 ct F–I VS–SI rounds and elongated fancies, with desirable polished short. Branded jewellery continues to outpace loose stones.<sup class="r"><a href="#s53">53</a></sup></p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <p class="since">Rapaport's 19 November comment has prices still falling in round 0.30–0.59 ct with larger diamonds stable; a week earlier 1–1.99 ct was stabilising, 2 ct and above steady, ovals firm and the US market solid ahead of Thanksgiving.<sup class="r"><a href="#s54">54</a></sup> StoneAlgo's average asking price for a 1 ct natural was $3,858 on 20 November, against $3,939 on 13 November and $3,820 on 14 October.<sup class="r"><a href="#s55">55</a></sup> India's cut-and-polished exports rose 10.5% to $1.13bn in October, with GJEPC reporting stronger orders and some firming in polished prices, though Diwali falling in November lengthened the month; April–October is down 4.5% at $6.95bn.<sup class="r"><a href="#s56">56</a></sup> October's RAPI stands: 0.30 ct −5.5%, 0.50 ct −2.3%, 1 ct −0.9%, 3 ct +0.9%.</p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ3</h2>
   <div class="why">
     <div><p>Polished stones are valued stone by stone against dealer price lists, with no independent daily price; a certificate fixes the grade, not the value. Exit runs through dealers or auction over months at a spread that can exceed a third of retail. Custody is simple and grading certificates support title. Access is wide, from a jeweller to a dealer to an auction room. The specific risk is the natural premium: lab-grown is physically identical, retails at a fifth of the price or less, and demand for natural now rests on branding, disclosure rules and buyers who care about the difference.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -630,7 +630,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
 
         <!-- Trade Architecture moved underneath as a full-width row -->
-        <div style="margin-top: 18px; border: 1px solid var(--line); padding: 20px; background: #faf7f0;">
+        <div style="margin-top: 18px; border: 1px solid var(--line); padding: 20px; background: #fff7f0;">
           <div style="font-family:var(--mono); font-size:14px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; margin-bottom: 4px;">Trade Architecture</div>
           <div style="font-family:var(--mono); font-size: 10px; text-transform:uppercase; letter-spacing:0.18em; color:#a8825a; margin-bottom:14px;">Tariffs · Duties · Sanctions · Updated 23 Sep 2026</div>
 
@@ -794,8 +794,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             </div>
             <svg viewBox="0 0 540 150" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; display:block;">
               <!-- y-axis grid -->
-              <line x1="62" y1="10" x2="62" y2="120" stroke="#dcd4c6" stroke-width="1"/>
-              <line x1="62" y1="120" x2="538" y2="120" stroke="#dcd4c6" stroke-width="1"/>
+              <line x1="62" y1="10" x2="62" y2="120" stroke="#ecd6c3" stroke-width="1"/>
+              <line x1="62" y1="120" x2="538" y2="120" stroke="#ecd6c3" stroke-width="1"/>
 
               <!-- y-axis labels: 0, 50, 100 -->
               <text x="56" y="123" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62">0</text>
@@ -803,8 +803,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
               <text x="56" y="13" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62">100</text>
 
               <!-- gridlines -->
-              <line x1="62" y1="65" x2="538" y2="65" stroke="#dcd4c6" stroke-width="1" stroke-dasharray="2,3"/>
-              <line x1="62" y1="10" x2="538" y2="10" stroke="#dcd4c6" stroke-width="1" stroke-dasharray="2,3"/>
+              <line x1="62" y1="65" x2="538" y2="65" stroke="#ecd6c3" stroke-width="1" stroke-dasharray="2,3"/>
+              <line x1="62" y1="10" x2="538" y2="10" stroke="#ecd6c3" stroke-width="1" stroke-dasharray="2,3"/>
 
               <!-- bar groups: 3 carat sizes; each with 3 bars (Rounds/Fancy/Squares) -->
               <!-- Scale: max ~100, available height = 110, so px per unit = 1.1 -->
@@ -852,13 +852,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
               D/VVS<br/><span style="color:#6f6a62; font-size: 10px; text-transform:none; letter-spacing:0; font-weight:400;">top tier</span>
             </div>
             <svg viewBox="0 0 540 150" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; display:block;">
-              <line x1="62" y1="10" x2="62" y2="120" stroke="#dcd4c6" stroke-width="1"/>
-              <line x1="62" y1="120" x2="538" y2="120" stroke="#dcd4c6" stroke-width="1"/>
+              <line x1="62" y1="10" x2="62" y2="120" stroke="#ecd6c3" stroke-width="1"/>
+              <line x1="62" y1="120" x2="538" y2="120" stroke="#ecd6c3" stroke-width="1"/>
               <text x="56" y="123" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62">0</text>
               <text x="56" y="68" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62">75</text>
               <text x="56" y="13" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62">150</text>
-              <line x1="62" y1="65" x2="538" y2="65" stroke="#dcd4c6" stroke-width="1" stroke-dasharray="2,3"/>
-              <line x1="62" y1="10" x2="538" y2="10" stroke="#dcd4c6" stroke-width="1" stroke-dasharray="2,3"/>
+              <line x1="62" y1="65" x2="538" y2="65" stroke="#ecd6c3" stroke-width="1" stroke-dasharray="2,3"/>
+              <line x1="62" y1="10" x2="538" y2="10" stroke="#ecd6c3" stroke-width="1" stroke-dasharray="2,3"/>
 
               <!-- Scale: max 150, height 110 → 0.733 px/unit -->
               <!-- 1 ct: R 91, F 98, S 86 -->
@@ -918,7 +918,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <h2>Retailer Margin Breakdown</h2>
           <div class="tag-line">Retail price = wholesale cost + gross margin · USD per loose stone, U.S. retail 2025 · 3ct natural margin is Modelled <span class="c c-x">Hyp</span></div>
         </div>
-        <div style="border: 1px solid var(--line); padding: 20px; background: #faf7f0;">
+        <div style="border: 1px solid var(--line); padding: 20px; background: #fff7f0;">
 
           <!-- Horizontal stacked bars. To accommodate $41,700 3ct natural, we use a log-style approach with the bar visually capped and labelled. -->
           <!-- Labels above each bar (full width), no cramped left column -->
@@ -932,7 +932,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Bar: cost 65% of $4,200/$5,000 = 54.6% of 680px = 371; margin 35% = 200px -->
             <rect x="0" y="30" width="371" height="38" fill="#141412"/>
             <rect x="371" y="30" width="200" height="38" fill="#a8825a"/>
-            <text x="10" y="55" font-family="JetBrains Mono, monospace" font-size="10" fill="#e9e1d1">cost $2,730</text>
+            <text x="10" y="55" font-family="JetBrains Mono, monospace" font-size="10" fill="#f4dfcb">cost $2,730</text>
             <text x="381" y="55" font-family="JetBrains Mono, monospace" font-size="10" fill="#141412">margin $1,470</text>
 
             <!-- ============ ROW 2, Lab-grown 1ct: retail $1,000 = cost $160 (16%) + margin $840 (84%) ============ -->
@@ -960,9 +960,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <rect x="0" y="300" width="482" height="38" fill="#141412"/>
             <rect x="482" y="300" width="188" height="38" fill="#a8825a"/>
             <!-- Break marker (zigzag at right edge) -->
-            <path d="M 668 296 L 676 310 L 668 324 L 676 338 L 668 342" stroke="#faf7f0" stroke-width="2" fill="none"/>
-            <path d="M 670 296 L 678 310 L 670 324 L 678 338 L 670 342" stroke="#faf7f0" stroke-width="2" fill="none"/>
-            <text x="10" y="325" font-family="JetBrains Mono, monospace" font-size="10" fill="#e9e1d1">cost $30,000</text>
+            <path d="M 668 296 L 676 310 L 668 324 L 676 338 L 668 342" stroke="#fff7f0" stroke-width="2" fill="none"/>
+            <path d="M 670 296 L 678 310 L 670 324 L 678 338 L 670 342" stroke="#fff7f0" stroke-width="2" fill="none"/>
+            <text x="10" y="325" font-family="JetBrains Mono, monospace" font-size="10" fill="#f4dfcb">cost $30,000</text>
             <text x="492" y="325" font-family="JetBrains Mono, monospace" font-size="10" fill="#141412">margin $11,700</text>
             <text x="700" y="358" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" text-anchor="end" font-style="normal">↑ bar truncated · drawn off-scale for visibility</text>
 
@@ -1092,7 +1092,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           </div>
         </div>
 
-        <div style="font-family:var(--mono); font-size: 11.5px; color:#6f6a62; margin-top: 14px; line-height: 1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid #a8825a;">
+        <div style="font-family:var(--mono); font-size: 11.5px; color:#6f6a62; margin-top: 14px; line-height: 1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid #a8825a;">
           <strong style="color: var(--ink);">The inflection.</strong> De Beers' June 2026 report marks the first signal that the post-Covid correction may be ending. Global natural diamond demand growth turned slightly positive in 2025 (+0.4% Y/Y after three consecutive years of decline: -1% / -8% / -5%), and U.S. independent-jeweller 1ct+ natural sales rebounded from -4% (2023) and -4% (2024) to <strong style="color: #7d5f3f;">+9% Y/Y in Q1 2026</strong>. Coloured and low-coloured (K-Z) natural diamond sales grew even faster, +15% Q4 2025, +19% Q1 2026, reflecting De Beers' Desert Diamonds marketing campaign. Average spend and carat weight both up 25%+ since 2023, suggesting consumers are trading up when they do buy. Gen Z now accounts for 23% of demand value despite being only 18% of consumers, the strongest generational over-index in the dataset.<sup class="r"><a href="#s3">3</a></sup>
         </div>
       </div>
@@ -1243,7 +1243,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
 
         <!-- Context footnote -->
-        <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 14px 16px; background: #faf7f0; border-left: 2px solid #a8825a;">
+        <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 14px 16px; background: #fff7f0; border-left: 2px solid #a8825a;">
           <strong style="color: var(--ink);">Like-for-like caveat.</strong> Reported figures are <em>total company / segment</em> revenue, not diamond-only. Signet is closest to pure-play diamond (~85%+ diamond mix).<sup class="r"><a href="#s2">2</a></sup> Chow Tai Fook and Titan figures are heavily skewed by <strong>gold jewellery</strong> (Chow Tai Fook 80%+ gold;<sup class="r"><a href="#s40">40</a></sup> Titan ~70-80% gold<sup class="r"><a href="#s41">41</a></sup>), gold price moves dominate their reported numbers. Tiffany and Richemont blend jewellery with watches; the figures above isolate the watches-and-jewellery segment where possible. Pandora's mix is dominated by silver charm bracelets, with diamond/LGD a small subset. Costco's figure is total warehouse-club revenue, jewellery is a rounding error within it, shown only for scale, though National Jeweler ranks it among the largest US fine-jewellery sellers and it is notable for selling natural diamonds only.<sup class="r"><a href="#s36">36</a></sup> <strong>For diamond-only retail figures by market, see Section III (Manufacturing &amp; Midstream).</strong>
         </div>
       </div>
@@ -1256,7 +1256,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <div class="tag-line">Six forces shaping the industry · BCG &amp; De Beers <span class="c c-m">Med</span></div>
         </div>
 
-        <div style="font-family:var(--mono); font-size: 11.5px; color:#6f6a62; margin-bottom: 14px; line-height: 1.6; padding: 12px 14px; background: #faf7f0; border-left: 2px solid #a8825a;">
+        <div style="font-family:var(--mono); font-size: 11.5px; color:#6f6a62; margin-bottom: 14px; line-height: 1.6; padding: 12px 14px; background: #fff7f0; border-left: 2px solid #a8825a;">
           <strong style="color: var(--ink);">Reading the directional ratings.</strong> Each of the six forces below carries a directional tag indicating its likely net impact on the <em>natural</em> diamond industry over the next decade. <span class="dir tailwind">Tailwind</span> = structurally positive for natural diamonds · <span class="dir headwind">Headwind</span> = structurally negative · <span class="dir mixed">Mixed</span> = ambiguous, depends on execution. Ratings reflect BCG / De Beers / industry consensus interpretation and are qualitative assessments, not probabilistic forecasts.
         </div>
 
@@ -1319,7 +1319,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
 
         <!-- ============ Net Directional Summary ============ -->
-        <div style="margin-top: 20px; padding: 18px 22px; background: #faf7f0; border-left: 3px solid #a8825a;">
+        <div style="margin-top: 20px; padding: 18px 22px; background: #fff7f0; border-left: 3px solid #a8825a;">
           <div style="font-family:var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #a8825a; margin-bottom: 10px;">◆ Net Directional Summary · Updated Jul 2026</div>
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px;">
             <div style="text-align: center; padding: 12px 8px; background: rgba(63,107,71, 0.08); border: 1px solid #7d5f3f;">
@@ -1368,7 +1368,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s50"><b>Rapaport</b>, "Understanding the Rapaport Trade (formerly RapNet) Price List", Aug 2026: average and best asking prices as discounts to the Rapaport List; worked example 3 ct D IF at −19% average and −38% best; GIA-graded A3+ basis. Business Wire, Nov 2024: 1.7 m diamonds listed on RapNet. <a href="https://help.rapaport.com/en/articles/2982413-understanding-the-rapaport-trade-formerly-rapnet-price-list" target="_blank">help.rapaport.com</a> <span class="c c-h">High</span></li>
 <li id="s51"><b>Draco Diamond</b>, "Diamond Price Chart 2026", Oct 2026, citing StoneAlgo: 1 ct natural average asking $3,820 on 14 Oct 2026 (listings $805–9,850); natural −40% per carat 2016–26; 5 ct natural $117,776. Retailer research page. <a href="https://www.dracodiamond.com/blogs/news/diamond-price-chart" target="_blank">dracodiamond.com</a> <span class="c c-m">Med</span></li>
 <li id="s52"><b>Estimonia</b>, "Thinking of Selling?", Oct 2026: a dealer typically pays 45–70% of an item's value; auction returns 75–88% after commission but takes weeks; buyer's premiums 20–26%. Secondary. (US Section 301 duties by country of cutting from 24 Jul 2026 are cited on this page already.) <a href="https://estimonia.com/guides/collectibles/hermes-birkin-bag-value-guide" target="_blank">estimonia.com</a> <span class="c c-l">Low</span></li>
- <li id="s53"><b>Rapaport</b>, "Prices of Smaller Diamonds Decline as Inventories Grow", 3 Nov 2026; Market Comment, 5 Nov 2026. <a href="https://rapaport.com/news/prices-of-smaller-diamonds-decline-as-inventories-grow/" target="_blank">rapaport.com</a> <span class="c c-h">High</span></li> </ol></details>
+ <li id="s53"><b>Rapaport</b>, "Prices of Smaller Diamonds Decline as Inventories Grow", 3 Nov 2026; Market Comment, 5 Nov 2026. <a href="https://rapaport.com/news/prices-of-smaller-diamonds-decline-as-inventories-grow/" target="_blank">rapaport.com</a> <span class="c c-h">High</span></li> <li id="s54"><b>Rapaport</b>, "Market Comment: November 19, 2026", 19 Nov 2026. Prices continue to fall in round 0.30 to 0.59 ct; larger diamonds stable. Market Comment of 12 November: 1 to 1.99 ct stabilising, 2 ct and above steady, ovals firm, US market solid before Thanksgiving. <a href="https://rapaport.com/type/news/" target="_blank">rapaport.com</a> <span class="c c-h">High</span></li> <li id="s55"><b>StoneAlgo</b>, "Lab Grown Diamond Prices", 20 Nov 2026. Average asking price of a 1 ct natural $3,858 on 20 November and $3,939 on 13 November. Listing aggregator. <a href="https://www.stonealgo.com/lab-grown-diamond-prices/" target="_blank">stonealgo.com</a> <span class="c c-m">Med</span></li> <li id="s56"><b>JCK</b>, 16 Nov 2026. GJEPC data for October 2026: gem and jewellery exports +34% to $2.92bn; cut and polished diamonds +10.5% to $1.13bn, April–October −4.5% at $6.95bn; polished lab-grown $170.5m, +81%; Diwali calendar effect. <a href="https://www.jckonline.com/?p=248503" target="_blank">jckonline.com</a> <span class="c c-h">High</span></li> </ol></details>
 <div class="note"><b>Changes in this refresh, 20 Oct 2026.</b> Natural Diamonds split into two briefs. This one carries Sections III–V unchanged from 19 October and the demand half of the outlook (Structural Dynamics; the De Beers ownership panel moved to Rough Diamonds), with a new regime line, "Since last update", and an indicators table. Sources renumbered in order of first citation; no figures changed.</div></section>
 </details>
 <div class="toc-lite"><a href="#sec-1"><span>I</span>The Diamond Value Chain</a><a href="#sec-2"><span>II</span>B2B &amp; Retail Pricing</a><a href="#sec-3"><span>III</span>Retailers · Key Players by Market</a><a href="#sec-4"><span>IV</span>Outlook · Demand to 2033</a><a href="#sec-5"><span>V</span>Indicators to monitor</a><a href="#sources"><span>VI</span>Sources</a></div>
@@ -1470,7 +1470,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
   let svgHTML = '';
   gridVals.forEach(v => {
     const y = P.t + innerH - (v / maxY) * innerH;
-    svgHTML += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#dcd4c6" stroke-width="0.5" />`;
+    svgHTML += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#ecd6c3" stroke-width="0.5" />`;
     svgHTML += `<text x="${P.l - 8}" y="${y + 3}" font-family="JetBrains Mono" font-size="10" fill="#6f6a62" text-anchor="end">${v}</text>`;
   });
 
@@ -1502,7 +1502,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
 
   natural.forEach((v, i) => {
     const [x, y] = toPoint(v, i);
-    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#faf7f0" stroke="#141412" stroke-width="1.5" />`;
+    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#fff7f0" stroke="#141412" stroke-width="1.5" />`;
   });
 
   let labLine = '';
@@ -1514,7 +1514,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
 
   lab.forEach((v, i) => {
     const [x, y] = toPoint(v, i);
-    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#faf7f0" stroke="#a8825a" stroke-width="1.5" />`;
+    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#fff7f0" stroke="#a8825a" stroke-width="1.5" />`;
   });
 
   const [lxN, lyN] = toPoint(natural[natural.length - 1], natural.length - 1);

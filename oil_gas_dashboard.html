@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -218,32 +218,32 @@ svg text{font-size:10px}
 .unit{font-family:var(--sans);font-size:11px;color:#a8825a;border:1px solid rgba(168,130,90,.32);padding:2px 9px;border-radius:2px;letter-spacing:.05em;flex:none}
 /* ---------- signature: transit corridors ---------- */
 .corr{display:grid;gap:20px}
-.corr-row{border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0;padding:20px 22px}
+.corr-row{border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0;padding:20px 22px}
 .corr-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:14px}
 .corr-name{font-family:var(--display);font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
 .tag{font-family:var(--sans);font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;padding:3px 10px;border-radius:2px;flex:none}
 .tag-crit{background:rgba(168,130,90,.15);color:#8c4a2f;border:1px solid rgba(168,130,90,.4)}
 .tag-warn{background:rgba(168,130,90,.13);color:#a8825a;border:1px solid rgba(168,130,90,.38)}
-.chan{position:relative;height:34px;background:#eae3d5;border-radius:2px;overflow:hidden;border:1px solid #dcd4c6}
+.chan{position:relative;height:34px;background:#f4e1d0;border-radius:2px;overflow:hidden;border:1px solid #ecd6c3}
 .chan i{position:absolute;inset:0;width:0;display:block;transition:width 1.25s cubic-bezier(.16,.84,.44,1)}
 .chan i.f-crit{background:repeating-linear-gradient(115deg,#8c4a2f 0 8px,#a8825a 8px 16px)}
 .chan i.f-warn{background:repeating-linear-gradient(115deg,#a8825a 0 8px,#785d40 8px 16px)}
-.chan i.f-zero{background:#dcd4c6}
+.chan i.f-zero{background:#ecd6c3}
 .chan em{position:absolute;top:0;bottom:0;width:1px;background:rgba(20,20,18,.22)}
 .corr-foot{display:flex;justify-content:space-between;gap:18px;margin-top:11px;flex-wrap:wrap}
 .corr-foot p{font-size:13px;color:#6f6a62;max-width:62ch}
 .corr-pct{font-family:var(--sans);font-size:13px;color:#141412;flex:none;white-space:nowrap}
 .corr-pct b{color:#a8825a;font-weight:500}
 /* ---------- charts ---------- */
-.panel{border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0;padding:24px}
+.panel{border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0;padding:24px}
 .chart-wrap{width:100%;overflow:hidden}
-.gl{stroke:#dcd4c6;stroke-width:1}
+.gl{stroke:#ecd6c3;stroke-width:1}
 .axis{fill:#6f6a62;font-family:var(--sans);font-size:11px}
 .ref{stroke:#3f6470;stroke-width:1;stroke-dasharray:4 4;opacity:.75}
 .ref-t{fill:#3f6470;font-family:var(--sans);font-size:10.5px;letter-spacing:.05em}
 .ln{fill:none;stroke:#a8825a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
-.pt{fill:#a8825a;stroke:#faf7f0;stroke-width:2.5}
-.pt-live{fill:#8c4a2f;stroke:#faf7f0;stroke-width:2.5}
+.pt{fill:#a8825a;stroke:#fff7f0;stroke-width:2.5}
+.pt-live{fill:#8c4a2f;stroke:#fff7f0;stroke-width:2.5}
 .plab{fill:#141412;font-family:var(--sans);font-size:11.5px;text-anchor:middle}
 /* ---------- balance bars ---------- */
 .bal{display:grid;gap:26px}
@@ -252,7 +252,7 @@ svg text{font-size:10px}
 .bal-lab small{display:block;font-family:var(--sans);font-size:10px;color:#6f6a62;letter-spacing:.1em;font-weight:400}
 .bar{display:flex;align-items:center;gap:12px;margin-bottom:7px}
 .bar-t{width:64px;flex:none;font-family:var(--sans);font-size:11px;color:#6f6a62;letter-spacing:.05em}
-.bar-track{flex:1;height:19px;background:#eae3d5;border-radius:2px;overflow:hidden}
+.bar-track{flex:1;height:19px;background:#f4e1d0;border-radius:2px;overflow:hidden}
 .bar-fill{height:100%;width:0;transition:width 1.1s cubic-bezier(.16,.84,.44,1)}
 .f-sup{background:#3f6470}
 .f-dem{background:#8c4a2f}
@@ -261,8 +261,8 @@ svg text{font-size:10px}
 .gap-def{color:#8c4a2f}
 .gap-sur{color:#3f6470}
 /* ---------- metric grid ---------- */
-.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:#dcd4c6;border:1px solid #dcd4c6;border-radius:2px}
-.m{background:#faf7f0;padding:20px 22px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:#ecd6c3;border:1px solid #ecd6c3;border-radius:2px}
+.m{background:#fff7f0;padding:20px 22px}
 .m .k{font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:#6f6a62;margin-bottom:9px}
 .m .v{font-family:var(--sans);font-size:31px;font-weight:500;line-height:1.1;letter-spacing:-.01em}
 .m .n{font-size:12.5px;color:#6f6a62;margin-top:8px;line-height:1.5}
@@ -273,14 +273,14 @@ svg text{font-size:10px}
 .dv{display:grid;gap:14px;margin-bottom:22px}
 .dv-row{display:grid;grid-template-columns:64px minmax(0,1fr) 78px;gap:14px;align-items:center}
 .dv-n{font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:.03em}
-.dv-track{height:22px;background:#eae3d5;border-radius:2px;overflow:hidden}
+.dv-track{height:22px;background:#f4e1d0;border-radius:2px;overflow:hidden}
 .dv-fill{height:100%;width:0;background:#a8825a;transition:width 1.1s cubic-bezier(.16,.84,.44,1)}
 .dv-fill.mid{background:#a8825a}
 .dv-fill.lo{background:#a8825a}
 .dv-v{font-family:var(--sans);font-size:14px;text-align:right}
 .tl-i{position:relative;padding:0 0 26px 28px}
 .tl-i:last-child{padding-bottom:0}
-.tl-i::before{content:"";position:absolute;left:-4.5px;top:8px;width:8px;height:8px;border-radius:50%;background:#6f6a62;border:2px solid #faf7f0}
+.tl-i::before{content:"";position:absolute;left:-4.5px;top:8px;width:8px;height:8px;border-radius:50%;background:#6f6a62;border:2px solid #fff7f0}
 .tl-i.hot::before{background:#8c4a2f;box-shadow:0 0 0 3px rgba(168,130,90,.2)}
 .tl-d{font-family:var(--sans);font-size:11px;letter-spacing:.1em;color:#a8825a;text-transform:uppercase}
 .tl-x{font-size:14.5px;margin-top:3px;max-width:70ch;color:#141412}
@@ -289,30 +289,30 @@ svg text{font-size:10px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:24px}
 /* ---------- overview: structure split ---------- */
 .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:24px}
-.who{border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0;padding:22px}
+.who{border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0;padding:22px}
 .who-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:4px}
 .who-t{font-family:var(--display);font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
 .who-s{font-family:var(--sans);font-size:22px;font-weight:500;flex:none}
 .who-l{font-size:12px;color:#6f6a62;font-family:var(--sans);letter-spacing:.09em;text-transform:uppercase;margin-bottom:14px}
 .who p{font-size:13.5px;color:#6f6a62;margin-bottom:14px}
 .who ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.who li{font-family:var(--sans);font-size:11px;color:#141412;background:#dcd4c6;border:1px solid #dcd4c6;padding:3px 9px;border-radius:2px}
+.who li{font-family:var(--sans);font-size:11px;color:#141412;background:#ecd6c3;border:1px solid #ecd6c3;padding:3px 9px;border-radius:2px}
 /* ---------- pipeline: value chain ---------- */
 .chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;position:relative}
-.stage{border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0;padding:22px;position:relative}
-.stage.broken{border-color:#8c4a2f;background:linear-gradient(#faf7f0,#faf7f0) padding-box}
+.stage{border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0;padding:22px;position:relative}
+.stage.broken{border-color:#8c4a2f;background:linear-gradient(#fff7f0,#fff7f0) padding-box}
 .stage-n{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;color:#6f6a62;text-transform:uppercase;margin-bottom:8px}
 .stage.broken .stage-n{color:#8c4a2f}
 .stage-t{font-family:var(--display);font-size:26px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;margin-bottom:10px}
 .stage p{font-size:13.5px;color:#6f6a62;margin-bottom:16px}
-.stage-m{border-top:1px solid #dcd4c6;padding-top:13px;display:grid;gap:8px}
+.stage-m{border-top:1px solid #ecd6c3;padding-top:13px;display:grid;gap:8px}
 .stage-m div{display:flex;justify-content:space-between;gap:12px;font-family:var(--sans);font-size:12px}
 .stage-m span:first-child{color:#6f6a62;letter-spacing:.04em}
 .stage-m span:last-child{color:#141412;text-align:right}
 .stage-flag{margin-top:15px;font-family:var(--sans);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#8c4a2f;border:1px solid rgba(168,130,90,.4);background:rgba(168,130,90,.12);padding:5px 10px;border-radius:2px;display:inline-block}
 .stage-ok{margin-top:15px;font-family:var(--sans);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#3f6470;border:1px solid rgba(90,75,138,.35);background:rgba(90,75,138,.1);padding:5px 10px;border-radius:2px;display:inline-block}
 /* ---------- bypass table ---------- */
-.tbl-wrap{overflow-x:auto;border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0}
+.tbl-wrap{overflow-x:auto;border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0}
 td.nm{color:#141412;font-family:var(--display);font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
 td.cap{font-family:var(--sans);color:#141412;white-space:nowrap}
 td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
@@ -320,8 +320,8 @@ td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transfo
 .s-run{color:#3f6470}
 .s-off{color:#6f6a62}
 .s-bad{color:#8c4a2f}
-.sum{display:flex;gap:0;margin-top:20px;border:1px solid #dcd4c6;border-radius:2px;overflow:hidden;flex-wrap:wrap}
-.sum div{flex:1 1 200px;padding:18px 20px;background:#faf7f0;border-right:1px solid #dcd4c6}
+.sum{display:flex;gap:0;margin-top:20px;border:1px solid #ecd6c3;border-radius:2px;overflow:hidden;flex-wrap:wrap}
+.sum div{flex:1 1 200px;padding:18px 20px;background:#fff7f0;border-right:1px solid #ecd6c3}
 .sum div:last-child{border-right:0}
 .sum .k{font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:#6f6a62;margin-bottom:8px}
 .sum .v{font-family:var(--sans);font-size:26px;font-weight:500}
@@ -329,7 +329,7 @@ td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transfo
 .rank{display:grid;gap:11px}
 .rank-row{display:grid;grid-template-columns:132px minmax(0,1fr) 92px;gap:14px;align-items:center}
 .rank-nm{font-family:var(--display);font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rank-track{height:22px;background:#eae3d5;border-radius:2px;overflow:hidden;position:relative}
+.rank-track{height:22px;background:#f4e1d0;border-radius:2px;overflow:hidden;position:relative}
 .rank-fill{height:100%;width:0;border-radius:2px;transition:width 1.1s cubic-bezier(.16,.84,.44,1)}
 .rank-v{font-family:var(--sans);font-size:13px;text-align:right;white-space:nowrap}
 .rank-v small{color:#6f6a62;font-size:11px}
@@ -343,26 +343,26 @@ td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transfo
 .leg2 .sw{width:11px;height:11px;border-radius:2px;flex:none}
 /* ---------- flow (who sells to whom) ---------- */
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.flow-card{border:1px solid #dcd4c6;border-radius:2px;background:#faf7f0;padding:20px 22px}
+.flow-card{border:1px solid #ecd6c3;border-radius:2px;background:#fff7f0;padding:20px 22px}
 .flow-card h4{font-family:var(--display);font-size:19px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;margin-bottom:4px}
 .flow-card .lead{font-family:var(--sans);font-size:12px;color:#a8825a;margin-bottom:14px;letter-spacing:.03em}
-.flow-line{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid #dcd4c6;font-size:13px}
+.flow-line{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid #ecd6c3;font-size:13px}
 .flow-line:first-of-type{border-top:0}
 .flow-from{color:#141412;flex:1}
 .flow-ar{color:#6f6a62;font-family:var(--sans)}
 .flow-v{font-family:var(--sans);color:#6f6a62;white-space:nowrap}
 /* ---------- destination split bar ---------- */
-.dest{display:flex;height:38px;border-radius:2px;overflow:hidden;border:1px solid #dcd4c6;margin-bottom:16px}
-.dest i{height:100%;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:11px;color:#faf7f0;font-weight:600;overflow:hidden}
+.dest{display:flex;height:38px;border-radius:2px;overflow:hidden;border:1px solid #ecd6c3;margin-bottom:16px}
+.dest i{height:100%;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:11px;color:#fff7f0;font-weight:600;overflow:hidden}
 .dest-key{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#6f6a62}
 .dest-key span{display:flex;align-items:center;gap:6px}
 .dest-key .d{width:11px;height:11px;border-radius:2px;flex:none}
 /* ---------- historical / eras ---------- */
-.hchart .gl{stroke:#dcd4c6;stroke-width:1}
+.hchart .gl{stroke:#ecd6c3;stroke-width:1}
 .hchart .axis{fill:#6f6a62;font-family:var(--sans);font-size:11px}
 .hln{fill:none;stroke:#a8825a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
 .harea{fill:url(#hg);opacity:.9}
-.hpt{fill:#a8825a;stroke:#faf7f0;stroke-width:2}
+.hpt{fill:#a8825a;stroke:#fff7f0;stroke-width:2}
 .hshock line{stroke:#8c4a2f;stroke-width:1;stroke-dasharray:3 3;opacity:.5}
 .hshock text{fill:#8c4a2f;font-family:var(--sans);font-size:10px;letter-spacing:.03em}
 .hbase{stroke:#3f6470;stroke-width:1;stroke-dasharray:5 4;opacity:.7}
@@ -370,14 +370,14 @@ td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transfo
 .opec-mark line{stroke:#3f6470;stroke-width:1.5;opacity:.9}
 .opec-mark text{fill:#3f6470;font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.04em}
 /* era band strip under chart */
-.eras{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#dcd4c6;border:1px solid #dcd4c6;border-radius:2px;margin-top:20px;overflow:hidden}
-.era{background:#faf7f0;padding:16px 16px}
+.eras{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ecd6c3;border:1px solid #ecd6c3;border-radius:2px;margin-top:20px;overflow:hidden}
+.era{background:#fff7f0;padding:16px 16px}
 .era .yr{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:#a8825a}
 .era .nm{font-family:var(--display);font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;margin:5px 0 7px;line-height:1}
 .era p{font-size:12px;color:#6f6a62;line-height:1.5}
 .etl-i{position:relative;padding:0 0 22px 30px}
 .etl-i:last-child{padding-bottom:0}
-.etl-i::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:#6f6a62;border:2px solid #faf7f0}
+.etl-i::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:#6f6a62;border:2px solid #fff7f0}
 .etl-i.founding::before{background:#3f6470;box-shadow:0 0 0 3px rgba(90,75,138,.2)}
 .etl-i.shock::before{background:#8c4a2f;box-shadow:0 0 0 3px rgba(168,130,90,.2)}
 .etl-d{font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:#a8825a;text-transform:uppercase}
@@ -412,11 +412,11 @@ td.st{font-family:var(--sans);font-size:11.5px;letter-spacing:.05em;text-transfo
 .pchart svg .avg-t{fill:#3f6470;font-family:var(--sans);font-size:11.5px}
 .pchart svg .ev{fill:var(--mute);font-family:var(--sans);font-size:11px;letter-spacing:.03em}
 /* a closed channel must not read as an empty one */
-.chan i.f-zero{background:repeating-linear-gradient(115deg,#c6bca6 0 6px,#dcd4c6 6px 12px)}
+.chan i.f-zero{background:repeating-linear-gradient(115deg,#d4b9a0 0 6px,#ecd6c3 6px 12px)}
 
-.dv.zero-based .dv-track{position:relative;background:#eae3d5}
+.dv.zero-based .dv-track{position:relative;background:#f4e1d0}
 .dv.zero-based .dv-track::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),#d3c9b4 calc(25% - 1px),#d3c9b4 25%)}
+  background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),#e0c7b0 calc(25% - 1px),#e0c7b0 25%)}
 .dv.zero-based .dv-fill{background:#a8825a}
 .dv-axis{margin-top:2px}
 .dv-scale{position:relative;display:block;height:16px;font-family:var(--sans);font-size:10.5px;color:var(--mute)}
@@ -537,7 +537,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -576,7 +576,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Metals, Energy &amp; Strategic Materials</a></div>
   <div class="brief-head">
     <h1>Oil &amp; Gas</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: futures · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: futures · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">Origins</div>United States · Saudi Arabia · Russia · Qatar · Canada</div>
@@ -602,10 +602,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
-  <p class="regime">The September reopening has reversed: Hormuz crude flows back to ~70% of pre-war after nine tanker attacks in a week, Brent at $110 for the first time since May, diesel the binding constraint.<sup class="r"><a href="#s19">19</a></sup><span class="c c-h">High</span></p>
-  <p class="since">Brent fell to about $91.7 on 10 November, down 14% on the month and from $117.64 on 30 October, on diplomacy over the Middle East conflict; two single-day falls of 10.9% and 8.7% in the first week of November. It remains +41% on the year and +51% in 2026; the closing high was $118.35 on 31 March. WTI is near $86.<sup class="r"><a href="#s29">29</a></sup><sup class="r"><a href="#s30">30</a></sup></p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">Surplus pricing: Hormuz crude flows are back near pre-war levels and the IEA now sees a fourth-quarter surplus. Brent is near $92 after three weekly falls, with attacks on tankers still a daily risk.<sup class="r"><a href="#s31">31</a> <a href="#s32">32</a> <a href="#s33">33</a></sup><span class="c c-h">High</span></p>
+  <p class="since">Brent settled $92.57 on 20 November and WTI $83.41, a third weekly decline that leaves both about 20% lower in November; Brent is still about 48% higher on the year.<sup class="r"><a href="#s31">31</a></sup><sup class="r"><a href="#s32">32</a></sup><sup class="r"><a href="#s34">34</a></sup> The IEA has reversed its forecast deficit to a fourth-quarter surplus of 1.7 mb/d on supply of 105 mb/d as Middle East exports recover.<sup class="r"><a href="#s33">33</a></sup> US crude stocks rose 3.4 m bbl to 417.8 m in the week to 13 November, against a forecast of 58,000 bbl.<sup class="r"><a href="#s35">35</a></sup> Risk has not gone: Iran's navy reported three tankers disabled by mines east of the Strait on 18 November, the Houthis fired missiles at Riyadh on 19 November, and Ukrainian drone attacks have cut Russian refinery runs by 45% since late October.<sup class="r"><a href="#s35">35</a></sup></p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ4</h2>
   <div class="why">
     <div><p>Brent, WTI and Henry Hub futures give continuous pricing and the deepest commodity liquidity available. The route is futures, so roll yield and margin are the limits on holding. Physical barrels or cargoes are not a portfolio asset.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -744,7 +744,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     
 
     <div class="panel hchart">
-      <svg viewBox="0 0 1000 420" role="img" aria-label="Real WTI crude oil price in constant 2025 dollars, 1960 to 2026, showing the posted-price era before 1970, the 1970s shocks and 1981 peak near $125, the mid-1980s collapse, the 2008 spike near $135, and about $70 in 2025."><defs><linearGradient id="wtiFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8825a" stop-opacity="0.20"/><stop offset="1" stop-color="#a8825a" stop-opacity="0"/></linearGradient></defs><line x1="68.0" y1="34" x2="68.0" y2="342" stroke="#dcd4c6" stroke-width="1"/><text class="era-t" x="76.0" y="18">Posted price</text><text class="era-n" x="76.0" y="30">Seven Sisters set it</text><rect x="222.0" y="34" width="154.0" height="308" fill="#a8825a" opacity="0.06"/><line x1="222.0" y1="34" x2="222.0" y2="342" stroke="#dcd4c6" stroke-width="1"/><text class="era-t" x="230.0" y="18">OPEC administers</text><text class="era-n" x="230.0" y="30">producer states set it</text><line x1="376.1" y1="34" x2="376.1" y2="342" stroke="#dcd4c6" stroke-width="1"/><text class="era-t" x="384.1" y="18">Market price</text><text class="era-n" x="384.1" y="30">exchange-traded, contested</text><line x1="68" y1="342.0" x2="850" y2="342.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="56" y="346.0" text-anchor="end">$0</text><line x1="68" y1="239.3" x2="850" y2="239.3" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="56" y="243.3" text-anchor="end">$50</text><line x1="68" y1="136.7" x2="850" y2="136.7" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="56" y="140.7" text-anchor="end">$100</text><line x1="68" y1="34.0" x2="850" y2="34.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="56" y="38.0" text-anchor="end">$150</text><line x1="68" y1="210.6" x2="850" y2="210.6" stroke="#3f6470" stroke-width="1.5" stroke-dasharray="6 5"/><text class="avg-t" x="860" y="214.6">Long-run average $64</text><path d="M 68.0,282.5 L 127.2,286.6 L 186.5,288.6 L 233.9,249.6 L 293.1,196.2 L 316.8,85.3 L 376.1,255.8 L 423.5,222.9 L 518.2,294.8 L 541.9,222.9 L 636.7,64.8 L 648.6,188.0 L 707.8,124.3 L 731.5,247.5 L 778.9,249.6 L 802.6,136.7 L 838.2,198.3 L 838.2,342 L 68.0,342 Z" fill="url(#wtiFill)"/><path d="M 68.0,282.5 L 127.2,286.6 L 186.5,288.6 L 233.9,249.6 L 293.1,196.2 L 316.8,85.3 L 376.1,255.8 L 423.5,222.9 L 518.2,294.8 L 541.9,222.9 L 636.7,64.8 L 648.6,188.0 L 707.8,124.3 L 731.5,247.5 L 778.9,249.6 L 802.6,136.7 L 838.2,198.3" fill="none" stroke="#a8825a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><line x1="222.0" y1="342" x2="222.0" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="222.0" y="363" text-anchor="middle">1973 embargo</text><line x1="293.1" y1="342" x2="293.1" y2="364" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="293.1" y="377" text-anchor="middle">1979 revolution</text><line x1="376.1" y1="342" x2="376.1" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="376.1" y="363" text-anchor="middle">1986 collapse</text><line x1="636.7" y1="342" x2="636.7" y2="364" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="636.7" y="377" text-anchor="middle">2008 peak</text><line x1="778.9" y1="342" x2="778.9" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="778.9" y="363" text-anchor="middle">2020 COVID</text><circle cx="316.8" cy="85.3" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="316.8" y="71.3" text-anchor="middle">$125 · 1981</text><circle cx="518.2" cy="294.8" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="518.2" y="316.8" text-anchor="middle">$23 · 1998</text><circle cx="636.7" cy="64.8" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="636.7" y="50.8" text-anchor="middle">$135 · 2008</text><circle cx="838.2" cy="198.3" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="838.2" y="220.3" text-anchor="middle">$70 · 2025</text><text class="axis" x="68.0" y="404" text-anchor="middle">1960</text><text class="axis" x="186.5" y="404" text-anchor="middle">1970</text><text class="axis" x="305.0" y="404" text-anchor="middle">1980</text><text class="axis" x="423.5" y="404" text-anchor="middle">1990</text><text class="axis" x="541.9" y="404" text-anchor="middle">2000</text><text class="axis" x="660.4" y="404" text-anchor="middle">2010</text><text class="axis" x="778.9" y="404" text-anchor="middle">2020</text></svg>
+      <svg viewBox="0 0 1000 420" role="img" aria-label="Real WTI crude oil price in constant 2025 dollars, 1960 to 2026, showing the posted-price era before 1970, the 1970s shocks and 1981 peak near $125, the mid-1980s collapse, the 2008 spike near $135, and about $70 in 2025."><defs><linearGradient id="wtiFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8825a" stop-opacity="0.20"/><stop offset="1" stop-color="#a8825a" stop-opacity="0"/></linearGradient></defs><line x1="68.0" y1="34" x2="68.0" y2="342" stroke="#ecd6c3" stroke-width="1"/><text class="era-t" x="76.0" y="18">Posted price</text><text class="era-n" x="76.0" y="30">Seven Sisters set it</text><rect x="222.0" y="34" width="154.0" height="308" fill="#a8825a" opacity="0.06"/><line x1="222.0" y1="34" x2="222.0" y2="342" stroke="#ecd6c3" stroke-width="1"/><text class="era-t" x="230.0" y="18">OPEC administers</text><text class="era-n" x="230.0" y="30">producer states set it</text><line x1="376.1" y1="34" x2="376.1" y2="342" stroke="#ecd6c3" stroke-width="1"/><text class="era-t" x="384.1" y="18">Market price</text><text class="era-n" x="384.1" y="30">exchange-traded, contested</text><line x1="68" y1="342.0" x2="850" y2="342.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="56" y="346.0" text-anchor="end">$0</text><line x1="68" y1="239.3" x2="850" y2="239.3" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="56" y="243.3" text-anchor="end">$50</text><line x1="68" y1="136.7" x2="850" y2="136.7" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="56" y="140.7" text-anchor="end">$100</text><line x1="68" y1="34.0" x2="850" y2="34.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="56" y="38.0" text-anchor="end">$150</text><line x1="68" y1="210.6" x2="850" y2="210.6" stroke="#3f6470" stroke-width="1.5" stroke-dasharray="6 5"/><text class="avg-t" x="860" y="214.6">Long-run average $64</text><path d="M 68.0,282.5 L 127.2,286.6 L 186.5,288.6 L 233.9,249.6 L 293.1,196.2 L 316.8,85.3 L 376.1,255.8 L 423.5,222.9 L 518.2,294.8 L 541.9,222.9 L 636.7,64.8 L 648.6,188.0 L 707.8,124.3 L 731.5,247.5 L 778.9,249.6 L 802.6,136.7 L 838.2,198.3 L 838.2,342 L 68.0,342 Z" fill="url(#wtiFill)"/><path d="M 68.0,282.5 L 127.2,286.6 L 186.5,288.6 L 233.9,249.6 L 293.1,196.2 L 316.8,85.3 L 376.1,255.8 L 423.5,222.9 L 518.2,294.8 L 541.9,222.9 L 636.7,64.8 L 648.6,188.0 L 707.8,124.3 L 731.5,247.5 L 778.9,249.6 L 802.6,136.7 L 838.2,198.3" fill="none" stroke="#a8825a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><line x1="222.0" y1="342" x2="222.0" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="222.0" y="363" text-anchor="middle">1973 embargo</text><line x1="293.1" y1="342" x2="293.1" y2="364" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="293.1" y="377" text-anchor="middle">1979 revolution</text><line x1="376.1" y1="342" x2="376.1" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="376.1" y="363" text-anchor="middle">1986 collapse</text><line x1="636.7" y1="342" x2="636.7" y2="364" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="636.7" y="377" text-anchor="middle">2008 peak</text><line x1="778.9" y1="342" x2="778.9" y2="350" stroke="#8c4a2f" stroke-width="1.5"/><text class="ev" x="778.9" y="363" text-anchor="middle">2020 COVID</text><circle cx="316.8" cy="85.3" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="316.8" y="71.3" text-anchor="middle">$125 · 1981</text><circle cx="518.2" cy="294.8" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="518.2" y="316.8" text-anchor="middle">$23 · 1998</text><circle cx="636.7" cy="64.8" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="636.7" y="50.8" text-anchor="middle">$135 · 2008</text><circle cx="838.2" cy="198.3" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="838.2" y="220.3" text-anchor="middle">$70 · 2025</text><text class="axis" x="68.0" y="404" text-anchor="middle">1960</text><text class="axis" x="186.5" y="404" text-anchor="middle">1970</text><text class="axis" x="305.0" y="404" text-anchor="middle">1980</text><text class="axis" x="423.5" y="404" text-anchor="middle">1990</text><text class="axis" x="541.9" y="404" text-anchor="middle">2000</text><text class="axis" x="660.4" y="404" text-anchor="middle">2010</text><text class="axis" x="778.9" y="404" text-anchor="middle">2020</text></svg>
     </div>
 
     <div class="eras">
@@ -1337,7 +1337,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     </div>
     
 
-    <div class="panel pchart"><svg viewBox="0 0 900 340" role="img" aria-label="Brent crude in 2026: about $70 before the war in February, $95 in March, a peak of $117 in April, $107 in May, $85 in June, $84 in July, $91 in August and about $114 in late September."><line x1="72" y1="278.0" x2="732" y2="278.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="60" y="282.0" text-anchor="end">$50</text><line x1="72" y1="216.0" x2="732" y2="216.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="60" y="220.0" text-anchor="end">$70</text><line x1="72" y1="154.0" x2="732" y2="154.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="60" y="158.0" text-anchor="end">$90</text><line x1="72" y1="92.0" x2="732" y2="92.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="60" y="96.0" text-anchor="end">$110</text><line x1="72" y1="30.0" x2="732" y2="30.0" stroke="#dcd4c6" stroke-width="1"/><text class="axis" x="60" y="34.0" text-anchor="end">$130</text><line x1="72" y1="216.0" x2="732" y2="216.0" stroke="#3f6470" stroke-width="1.5" stroke-dasharray="6 5"/><text class="avg-t" x="742" y="220.0">Pre-war baseline $70</text><path d="M 72.0,216.0 L 166.3,138.5 L 260.6,70.3 L 354.9,101.3 L 449.1,169.5 L 543.4,172.6 L 637.7,150.9 L 732.0,79.6" fill="none" stroke="#a8825a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="72.0" cy="216.0" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="72.0" y="238.0" text-anchor="middle">$70</text><text class="axis" x="72.0" y="304" text-anchor="middle">FEB</text><text class="ev" x="72.0" y="322" text-anchor="middle">pre-war</text><circle cx="166.3" cy="138.5" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="166.3" y="160.5" text-anchor="middle">$95</text><text class="axis" x="166.3" y="304" text-anchor="middle">MAR</text><circle cx="260.6" cy="70.3" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="260.6" y="56.3" text-anchor="middle">$117</text><text class="axis" x="260.6" y="304" text-anchor="middle">APR</text><text class="ev" x="260.6" y="322" text-anchor="middle">peak</text><circle cx="354.9" cy="101.3" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="354.9" y="123.3" text-anchor="middle">$107</text><text class="axis" x="354.9" y="304" text-anchor="middle">MAY</text><circle cx="449.1" cy="169.5" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="449.1" y="191.5" text-anchor="middle">$85</text><text class="axis" x="449.1" y="304" text-anchor="middle">JUN</text><circle cx="543.4" cy="172.6" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="543.4" y="194.6" text-anchor="middle">$84</text><text class="axis" x="543.4" y="304" text-anchor="middle">JUL</text><circle cx="637.7" cy="150.9" r="4.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="637.7" y="172.9" text-anchor="middle">$91</text><text class="axis" x="637.7" y="304" text-anchor="middle">AUG</text><circle cx="732.0" cy="79.6" r="5.5" fill="#a8825a" stroke="#f4efe6" stroke-width="2"/><text class="val" x="724.0" y="65.6" text-anchor="end">$114</text><text class="axis" x="732.0" y="304" text-anchor="middle">SEP</text><text class="ev" x="732.0" y="322" text-anchor="end">late-Sep spot</text></svg>
+    <div class="panel pchart"><svg viewBox="0 0 900 340" role="img" aria-label="Brent crude in 2026: about $70 before the war in February, $95 in March, a peak of $117 in April, $107 in May, $85 in June, $84 in July, $91 in August and about $114 in late September."><line x1="72" y1="278.0" x2="732" y2="278.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="60" y="282.0" text-anchor="end">$50</text><line x1="72" y1="216.0" x2="732" y2="216.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="60" y="220.0" text-anchor="end">$70</text><line x1="72" y1="154.0" x2="732" y2="154.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="60" y="158.0" text-anchor="end">$90</text><line x1="72" y1="92.0" x2="732" y2="92.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="60" y="96.0" text-anchor="end">$110</text><line x1="72" y1="30.0" x2="732" y2="30.0" stroke="#ecd6c3" stroke-width="1"/><text class="axis" x="60" y="34.0" text-anchor="end">$130</text><line x1="72" y1="216.0" x2="732" y2="216.0" stroke="#3f6470" stroke-width="1.5" stroke-dasharray="6 5"/><text class="avg-t" x="742" y="220.0">Pre-war baseline $70</text><path d="M 72.0,216.0 L 166.3,138.5 L 260.6,70.3 L 354.9,101.3 L 449.1,169.5 L 543.4,172.6 L 637.7,150.9 L 732.0,79.6" fill="none" stroke="#a8825a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="72.0" cy="216.0" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="72.0" y="238.0" text-anchor="middle">$70</text><text class="axis" x="72.0" y="304" text-anchor="middle">FEB</text><text class="ev" x="72.0" y="322" text-anchor="middle">pre-war</text><circle cx="166.3" cy="138.5" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="166.3" y="160.5" text-anchor="middle">$95</text><text class="axis" x="166.3" y="304" text-anchor="middle">MAR</text><circle cx="260.6" cy="70.3" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="260.6" y="56.3" text-anchor="middle">$117</text><text class="axis" x="260.6" y="304" text-anchor="middle">APR</text><text class="ev" x="260.6" y="322" text-anchor="middle">peak</text><circle cx="354.9" cy="101.3" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="354.9" y="123.3" text-anchor="middle">$107</text><text class="axis" x="354.9" y="304" text-anchor="middle">MAY</text><circle cx="449.1" cy="169.5" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="449.1" y="191.5" text-anchor="middle">$85</text><text class="axis" x="449.1" y="304" text-anchor="middle">JUN</text><circle cx="543.4" cy="172.6" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="543.4" y="194.6" text-anchor="middle">$84</text><text class="axis" x="543.4" y="304" text-anchor="middle">JUL</text><circle cx="637.7" cy="150.9" r="4.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="637.7" y="172.9" text-anchor="middle">$91</text><text class="axis" x="637.7" y="304" text-anchor="middle">AUG</text><circle cx="732.0" cy="79.6" r="5.5" fill="#a8825a" stroke="#fcede0" stroke-width="2"/><text class="val" x="724.0" y="65.6" text-anchor="end">$114</text><text class="axis" x="732.0" y="304" text-anchor="middle">SEP</text><text class="ev" x="732.0" y="322" text-anchor="end">late-Sep spot</text></svg>
     </div>
 
     <div class="mgrid" style="margin-top:24px">
@@ -1663,7 +1663,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s26"><b>Admiral Markets, "EIA Crude Oil Inventories Preview: 15 October 2026"</b>. US commercial crude 424.1 mb (−3.2 mb week to 2 Oct); SPR 283.0 mb; distillates 105.1 mb; Brent ~$105.2 on 8 Oct; Hurricane Isaias ~500 kb/d Gulf of Mexico shut-in. <a href="https://admiralmarkets.com/analytics/traders-blog/eia-crude-oil-inventories-october-2026" target="_blank">admiralmarkets.com</a> <span class="c c-m">Med</span></li>
 <li id="s27"><b>Intercontinental Exchange</b>, "ICE Brent Options Reach Record Traded Volume in Q3 2026", 13 Oct 2026, 28 m options contracts in Q3; ADV over 437,200, +63% YTD; options OI 4 m; ADV across Brent futures and options +23% YTD. <a href="https://ir.theice.com/press/news-details/2026/ICE-Brent-Options-Reach-Record-Traded-Volume-in-Q3-2026-as-Customers-Manage-Risk-Across-the-Brent-Curve/default.aspx" target="_blank">ir.theice.com</a> <span class="c c-h">High</span></li>
 <li id="s28"><b>Intercontinental Exchange</b>, "Intercontinental Exchange Reports January Statistics", Feb 2026, Brent ADV +24% y/y; record Brent futures OI 7.5 m lots on 26 Jan 2026. <a href="https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Reports-January-Statistics/default.aspx" target="_blank">ir.theice.com</a> <span class="c c-h">High</span></li>
- <li id="s29"><b>Investing.com</b>, Brent futures historical data, 27 Oct–10 Nov 2026. <a href="https://www.investing.com/commodities/brent-oil-historical-data" target="_blank">investing.com</a> <span class="c c-m">Med</span></li> <li id="s30"><b>World Oil Monitor</b>, Brent close $91.86 on 10 Nov 2026; 52-week high $118.35 (31 Mar); +51.2% YTD. <a href="https://worldoilmonitor.com/brent" target="_blank">worldoilmonitor.com</a> <span class="c c-m">Med</span></li> </ol></details>
+ <li id="s29"><b>Investing.com</b>, Brent futures historical data, 27 Oct–10 Nov 2026. <a href="https://www.investing.com/commodities/brent-oil-historical-data" target="_blank">investing.com</a> <span class="c c-m">Med</span></li> <li id="s30"><b>World Oil Monitor</b>, Brent close $91.86 on 10 Nov 2026; 52-week high $118.35 (31 Mar); +51.2% YTD. <a href="https://worldoilmonitor.com/brent" target="_blank">worldoilmonitor.com</a> <span class="c c-m">Med</span></li> <li id="s31"><b>CNBC</b>, "Oil prices set for third straight weekly decline on Middle East export flows", 20 Nov 2026. Brent $92.22 intraday; nearly −4% on the week; Hormuz crude shipments back to roughly pre-war levels; Houthi attacks on Riyadh. <a href="https://www.cnbc.com/2026/11/20/oil-wti-brent-hormuz.html" target="_blank">cnbc.com</a> <span class="c c-h">High</span></li> <li id="s32"><b>Trading Economics</b>, "Brent crude oil", 20 Nov 2026. Brent $92.57 (+0.64%); WTI $83.41; Brent −14.93% on the month, +47.97% on the year. Data vendor. <a href="https://tradingeconomics.com/commodity/brent-crude-oil" target="_blank">tradingeconomics.com</a> <span class="c c-m">Med</span></li> <li id="s33"><b>Reuters via bdnews24</b>, "Oil prices fall on expectations of coming supply surplus", 16 Nov 2026. IEA: fourth-quarter supply 105 mb/d, 1.7 mb/d above forecast demand, reversing a forecast deficit. <a href="https://bdnews24.com/business/b2vl1adjyc" target="_blank">bdnews24.com</a> <span class="c c-h">High</span></li> <li id="s34"><b>Reuters via The Nation</b>, "Oil falls on Nov 18 as US crude stocks rise by 3.4m barrels", 19 Nov 2026. Both benchmarks on course to lose about 20% in November as Middle East exports rise and shipping rates fall. <a href="https://www.nationthailand.com/news/world/40073656" target="_blank">nationthailand.com</a> <span class="c c-h">High</span></li> <li id="s35"><b>Reuters via Khaleej Times</b>, "Oil prices steady as Middle East shipping attacks counter supply surplus outlook", 19 Nov 2026. EIA stocks +3.4 m bbl to 417.8 m; three tankers disabled by mines on 18 November per Iranian media; Houthi missiles at Riyadh; Russian refinery runs −45%. <a href="https://www.khaleejtimes.com/oil-prices-steady-as-middle-east-shipping-attacks-counter-supply-surplus-outlook" target="_blank">khaleejtimes.com</a> <span class="c c-h">High</span></li> </ol></details>
 <div class="note"><b>Changes in this refresh, 19 Oct 2026.</b> Brief: date, regime and "Since last update" rewritten around the mid-October Hormuz re-escalation. Section IX: chart caption extended; the early-October Dated/futures card replaced by the 16 Oct close; EIA card moved from the September to the October STEO; the Reuters consensus card annotated as overtaken. Section X: all four gas cards refreshed from July to October prints, the first update since launch; European and Asian figures tagged Medium and the index inconsistency logged at source 25. Section XI: cards rebuilt on the October OMR with a Hormuz-flow card replacing the August shut-in figure; revision history extended. Section XIII: IEA vintage, 4Q demand and refinery-run cards updated. Sources 18–26 added; 34 new sourced figures. OPEC and EIA demand bars in XIII remain July vintage and are flagged as such.</div></section>
 
 </details>

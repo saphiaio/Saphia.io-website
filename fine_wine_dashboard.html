@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -216,7 +216,7 @@ svg text{font-size:10px}
 .era .y{font-family:var(--sans);font-weight:700;color:#a8825a;font-size:14px;padding-top:3px}
 .era .t{font-size:15px;font-family:var(--sans);color:var(--ink);white-space:normal;border:0;background:none;padding:0;margin-left:0;line-height:1.5;overflow-wrap:break-word}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 26px}
-.card{background:#faf7f0;border:1px solid #a8825a;padding:14px 16px;border-top:3px solid #a8825a}
+.card{background:#fff7f0;border:1px solid #a8825a;padding:14px 16px;border-top:3px solid #a8825a}
 .card .v{font-family:var(--sans);font-size:22px;font-weight:700;color:#a8825a}
 .card .l{font-size:13px;color:#6f6a62;font-style:italic}
 .decant.o{border-left-color:#9b4a22}
@@ -337,7 +337,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}

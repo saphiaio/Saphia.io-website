@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -209,8 +209,8 @@ svg text{font-size:10px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ctl{transition:none}}
 
 /* carried from the source page, re-coloured */
-.metrics{display:grid;grid-template-columns:repeat(4, 1fr);gap:0;border-top:1px solid #141412;border-bottom:1px solid #dcd4c6;margin-bottom:12px}
-.metric{padding:22px 24px 22px 0;border-right:1px solid #dcd4c6;position:relative}
+.metrics{display:grid;grid-template-columns:repeat(4, 1fr);gap:0;border-top:1px solid #141412;border-bottom:1px solid #ecd6c3;margin-bottom:12px}
+.metric{padding:22px 24px 22px 0;border-right:1px solid #ecd6c3;position:relative}
 .metric:last-child{border-right:none}
 .metric .label{font-family:var(--sans);font-size:10.5px;text-transform:uppercase;letter-spacing:0.18em;color:#6f6a62;margin-bottom:12px}
 .metric .value{font-family:var(--sans);font-weight:500;font-size:26px;letter-spacing:0;line-height:1;display:flex;align-items:baseline;gap:6px;color:var(--bronze-lo)}
@@ -227,12 +227,12 @@ svg text{font-size:10px}
 .dir.headwind::before{content:"▼ "}
 .dir.mixed::before{content:"◆ "}
 /* ===== Mine Closure Watch (Structural Dynamics supporting panel) ===== */
-  .mine-watch{margin-top:24px;border:1px solid #dcd4c6;border-left:3px solid #a8825a;background:#faf7f0;padding:20px 22px}
+  .mine-watch{margin-top:24px;border:1px solid #ecd6c3;border-left:3px solid #a8825a;background:#fff7f0;padding:20px 22px}
 .mine-watch .mw-label{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#a8825a;margin-bottom:8px}
 .mine-watch .mw-title{font-family:var(--sans);font-size:14px;font-weight:600;color:#141412;margin-bottom:8px;letter-spacing:0.01em}
 .mine-watch .mw-intro{font-family:var(--sans);font-size:12px;color:#6f6a62;line-height:1.65;margin-bottom:4px}
 .mine-watch .mw-intro strong{color:#141412}
-.mine-row-watch{padding:14px 0;border-bottom:1px solid #dcd4c6}
+.mine-row-watch{padding:14px 0;border-bottom:1px solid #ecd6c3}
 .mine-row-watch:last-of-type{border-bottom:none;padding-bottom:2px}
 .mine-row-watch .mr-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:7px}
 .mine-row-watch .mr-name{font-family:var(--sans);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:#141412}
@@ -249,10 +249,10 @@ svg text{font-size:10px}
 .mine-status .ast{margin-right:6px;vertical-align:0px}
 /* Make the metric .value flex layout play nicely with the badge */
   .metric .value .conf{margin-left:8px;align-self:center}
-.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border:1px solid #dcd4c6;background:#faf7f0}
-.col{padding:28px 30px;border-right:1px solid #dcd4c6}
+.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:0;border:1px solid #ecd6c3;background:#fff7f0}
+.col{padding:28px 30px;border-right:1px solid #ecd6c3}
 .col:last-child{border-right:none}
-.panel-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #dcd4c6}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid #ecd6c3}
 .panel-head h2{font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:0.02em;text-transform:uppercase}
 .panel-head .tag-line{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.15em;color:#6f6a62}
 .prod-chart{width:100%;max-width:728px;height:auto;aspect-ratio:700 / 240;display:block;margin:0 auto}
@@ -262,8 +262,8 @@ svg text{font-size:10px}
 .legend-dot.lab{background:#3f6470}
 tbody td .country{font-family:var(--sans);font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:0.02em}
 tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-align:middle;margin-left:8px}
-.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #dcd4c6}
-.price-cell{padding:18px 18px 18px 0;border-right:1px solid #dcd4c6;border-bottom:1px solid #dcd4c6}
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #ecd6c3}
+.price-cell{padding:18px 18px 18px 0;border-right:1px solid #ecd6c3;border-bottom:1px solid #ecd6c3}
 .price-cell:nth-child(even){padding-left:18px;padding-right:0;border-right:none}
 .price-cell:nth-last-child(-n+2){border-bottom:none}
 .price-cell .ptype{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.18em;color:#6f6a62;margin-bottom:6px}
@@ -273,8 +273,8 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .price-cell .amount{font-family:var(--sans);font-weight:400;font-size:22px;letter-spacing:-0.02em;line-height:1}
 .price-cell .delta{font-family:var(--sans);font-size:11px;color:#8c4a2f;margin-top:6px;letter-spacing:0.02em}
 .price-cell .delta.pos{color:#3f6b47}
-.compare-bar{margin-top:20px;padding:18px;background:#faf7f0;border-left:3px solid #a8825a}
-.compare-bar .ct{font-family:var(--sans);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.02em;color:#141412;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #dcd4c6}
+.compare-bar{margin-top:20px;padding:18px;background:#fff7f0;border-left:3px solid #a8825a}
+.compare-bar .ct{font-family:var(--sans);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.02em;color:#141412;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #ecd6c3}
 .compare-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-family:var(--sans);font-size:12px}
 .compare-row:last-child{margin-bottom:0}
 .compare-row .lbl{width:80px;color:#6f6a62}
@@ -284,14 +284,14 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .compare-row .fill.lab{background:#3f6470}
 .compare-row .val{width:110px;text-align:right;font-weight:500}
 .mfg-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.mfg-card{border:1px solid #dcd4c6;padding:20px;background:#faf7f0}
+.mfg-card{border:1px solid #ecd6c3;padding:20px;background:#fff7f0}
 .mfg-card .country-name{font-family:var(--sans);font-size:16px;font-weight:500;letter-spacing:0.02em;text-transform:uppercase;margin-bottom:4px}
 .mfg-card .role{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.18em;color:#a8825a;margin-bottom:14px}
-.mfg-stat{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #dcd4c6;font-family:var(--sans);font-size:12px;gap:10px}
+.mfg-stat{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #ecd6c3;font-family:var(--sans);font-size:12px;gap:10px}
 .mfg-stat .k{color:#6f6a62;flex:1}
 .mfg-stat .v{font-weight:500;text-align:right}
-.retail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #dcd4c6}
-.retail-card{padding:22px;border-right:1px solid #dcd4c6;border-bottom:1px solid #dcd4c6;background:#faf7f0}
+.retail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #ecd6c3}
+.retail-card{padding:22px;border-right:1px solid #ecd6c3;border-bottom:1px solid #ecd6c3;background:#fff7f0}
 .retail-card:nth-child(even){border-right:none}
 .retail-card:nth-last-child(-n+2){border-bottom:none}
 .retail-card .pct{font-family:var(--sans);font-weight:400;font-size:40px;letter-spacing:-0.03em;line-height:1;color:#141412}
@@ -299,10 +299,10 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .retail-card .desc{font-family:var(--sans);font-size:12px;color:#141412;margin-top:10px;line-height:1.5}
 .retail-card .src{font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:0.15em;color:#6f6a62;margin-top:14px}
 /* ===== Mine list (expandable) ===== */
-  .mine-tile:hover{background:#faf7f0 !important}
-.mine-tile.active{background:#faf7f0 !important}
-.mine-country-name{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.04em;color:#141412;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid #dcd4c6}
-.mine-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #dcd4c6;align-items:baseline}
+  .mine-tile:hover{background:#fff7f0 !important}
+.mine-tile.active{background:#fff7f0 !important}
+.mine-country-name{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:0.04em;color:#141412;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid #ecd6c3}
+.mine-row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #ecd6c3;align-items:baseline}
 .mine-row:last-child{border-bottom:none}
 .mine-name{font-family:var(--sans);font-size:11.5px;font-weight:500;color:#141412;flex-shrink:0}
 .mine-meta{font-family:var(--sans);font-size:10px;color:#6f6a62;text-align:right;line-height:1.45}
@@ -345,9 +345,9 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 .metrics{grid-template-columns:repeat(2, 1fr)}
 .metric:nth-child(2){border-right:none}
 .layout{grid-template-columns:1fr}
-.col{border-right:none;border-bottom:1px solid #dcd4c6}
+.col{border-right:none;border-bottom:1px solid #ecd6c3}
 .retail-grid{grid-template-columns:1fr}
-.retail-card{border-right:none;border-bottom:1px solid #dcd4c6}
+.retail-card{border-right:none;border-bottom:1px solid #ecd6c3}
 .mfg-grid{grid-template-columns:1fr}
 }
 @media (max-width: 768px) {
@@ -359,12 +359,12 @@ tbody td .flag-bar{display:inline-block;height:4px;background:#141412;vertical-a
 /* Card with collapsible markup */
     .mfg-card.mobile-collapsible,
     .news-item.mobile-collapsible{cursor:pointer;position:relative;transition:background 0.15s}
-.mfg-card.mobile-collapsible:hover{background:#faf7f0}
+.mfg-card.mobile-collapsible:hover{background:#fff7f0}
 /* Visual affordance: small "+" sign at top right indicating tap to expand */
     .mfg-card.mobile-collapsible::after,
     .news-item.mobile-collapsible::after{content:"+";position:absolute;top:14px;right:14px;width:22px;height:22px;border:1px solid #a8825a;color:#a8825a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:500;line-height:1;transition:transform 0.25s, background 0.15s}
 .mfg-card.mobile-collapsible.mobile-expanded::after,
-    .news-item.mobile-collapsible.mobile-expanded::after{content:"−";background:#a8825a;color:#faf7f0}
+    .news-item.mobile-collapsible.mobile-expanded::after{content:"−";background:#a8825a;color:#fff7f0}
 /* mfg-card: hide all .mfg-stat rows except the FIRST one when collapsed */
     .mfg-card.mobile-collapsible:not(.mobile-expanded) .mfg-stat:not(:first-of-type){display:none}
 /* Also hide the "role" subhead when collapsed to make it more terse */
@@ -489,7 +489,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -554,10 +554,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 10 Nov 2026</span></div>
-  <p class="regime">The De Beers sale has a buyer. On 9 November President Boko named the Global Diamond Consortium as Botswana's preferred bidder and said the state's stake rises from 15% to 30%, making it the largest single shareholder; Namibia and Angola join. Rough prices still unrepaired; the sightholder list cut to 45–50.<sup class="r"><a href="#s58">58</a> <a href="#s2">2</a></sup><span class="c c-h">High</span></p>
-  <p class="since"><strong>10 Nov 2026:</strong> In his State of the Nation address in Gaborone on 9 November, President Duma Boko said the government has selected the Gareth Penny-led Global Diamond Consortium as its preferred bidder for Anglo American's 85% of De Beers, that Botswana's holding will double from 15% to 30% on completion, making it the single largest shareholder, and that Namibia and Angola will participate. Anglo said it noted the statement and is working with the governments and GDC towards definitive agreements; De Beers CEO Al Cook, present in parliament, welcomed the remarks. The 30% is above the ~25% Bloomberg reported in October; with the three producer states together still reported below 50%, private control stands, but 30% is close to a blocking minority on special resolutions. Price and structure are not yet disclosed.<sup class="r"><a href="#s58">58</a></sup> Rebuilt as a separate brief from Natural Diamonds, 20 Oct 2026. Bloomberg (13 Oct): Botswana and the Global Diamond Consortium are near agreement on a structure that lifts Gaborone's stake from 15% to about 25%, with Botswana, Namibia and Angola together below 50%, so control stays private; Botswana had sought a majority in September 2025.<sup class="r"><a href="#s1">1</a> <a href="#s2">2</a></sup> Anglo's CEO said last week he hopes to complete by end-2026.<sup class="r"><a href="#s2">2</a></sup> De Beers' Q2 sight revenue was $665m (−44%) at $110/ct (−37%); H1 realised price $105/ct, −32%; 2026 guidance 21–26 Mct unchanged. Sight 9 runs 26–30 Oct.<sup class="r"><a href="#s3">3</a> <a href="#s4">4</a></sup> Ekati is on care and maintenance.<sup class="r"><a href="#s5">5</a></sup></p>
-  <p class="expiry" data-expires="2026-12-10"><span class="t">Review due</span><span class="ex-s">Commentary as of 10 Nov 2026; review due 10 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">The De Beers sale has a named buyer but no signed agreement yet. Botswana's stake is to rise from 15% to 30%, and Angola has put $180m against its share. Rough prices still unrepaired; the sightholder list cut to 45–50; the last sight of the year opens on 30 November.<sup class="r"><a href="#s58">58</a> <a href="#s2">2</a> <a href="#s59">59</a> <a href="#s60">60</a> <a href="#s61">61</a></sup><span class="c c-h">High</span></p>
+  <p class="since"><strong>23 Nov 2026:</strong> No definitive agreement between Anglo American and the Global Diamond Consortium has been announced; the consortium said on 9 November it hoped to finalise agreements "as soon as possible".<sup class="r"><a href="#s59">59</a></sup> On 20 November Endiama's chief executive put Angola's proposed investment at $180m, a figure Mining.com reads as valuing De Beers at about $1.8bn; how the stake would be acquired was not specified.<sup class="r"><a href="#s60">60</a></sup> De Beers held prices at a small October sight; Sight 10 runs 30 November–4 December and sightholders expect next year's allocations in December.<sup class="r"><a href="#s61">61</a></sup> India's cut-and-polished exports rose 10.5% to $1.13bn in October, a month lengthened by Diwali falling in November, and are down 4.5% at $6.95bn for April–October.<sup class="r"><a href="#s62">62</a></sup> <strong>10 Nov 2026:</strong> In his State of the Nation address in Gaborone on 9 November, President Duma Boko said the government has selected the Gareth Penny-led Global Diamond Consortium as its preferred bidder for Anglo American's 85% of De Beers, that Botswana's holding will double from 15% to 30% on completion, making it the single largest shareholder, and that Namibia and Angola will participate. Anglo said it noted the statement and is working with the governments and GDC towards definitive agreements; De Beers CEO Al Cook, present in parliament, welcomed the remarks. The 30% is above the ~25% Bloomberg reported in October; with the three producer states together still reported below 50%, private control stands, but 30% is close to a blocking minority on special resolutions. Price and structure are not yet disclosed.<sup class="r"><a href="#s58">58</a></sup> Rebuilt as a separate brief from Natural Diamonds, 20 Oct 2026. Bloomberg (13 Oct): Botswana and the Global Diamond Consortium are near agreement on a structure that lifts Gaborone's stake from 15% to about 25%, with Botswana, Namibia and Angola together below 50%, so control stays private; Botswana had sought a majority in September 2025.<sup class="r"><a href="#s1">1</a> <a href="#s2">2</a></sup> Anglo's CEO said last week he hopes to complete by end-2026.<sup class="r"><a href="#s2">2</a></sup> De Beers' Q2 sight revenue was $665m (−44%) at $110/ct (−37%); H1 realised price $105/ct, −32%; 2026 guidance 21–26 Mct unchanged. Sight 9 runs 26–30 Oct.<sup class="r"><a href="#s3">3</a> <a href="#s4">4</a></sup> Ekati is on care and maintenance.<sup class="r"><a href="#s5">5</a></sup></p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ2</h2>
   <div class="why">
     <div><p>Rough is not held; it is processed. Price is set by De Beers at each sight and by sealed tender elsewhere, with no public index and no negotiation; parcels are viewed and bid on by manufacturers and dealers who will cut or re-sell within months. A party outside the sight system can buy at tender, which is why this is Σ2 and not Σ1, but it needs a Kimberley Process-registered importer, the capital for a parcel, a cutter and a route to the polished market, and the exit is the same tender room or a Surat factory. Title is clean (KP certificate, invoice) and custody simple; valuation is the problem, since a parcel's worth depends on what it will yield once cut, and that is the buyer's judgement against the seller's price. The practical route to rough exposure is mining equity or a sightholder's business, neither of which is the stone.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -685,7 +685,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
         <!-- ============== Expandable mine list ============== -->
         <div id="mineListContainer" style="max-height: 0; overflow: hidden; transition: max-height 0.5s ease-in-out;">
-          <div style="margin-top: 18px; border: 1px solid #a8825a; padding: 22px; background: #faf7f0;">
+          <div style="margin-top: 18px; border: 1px solid #a8825a; padding: 22px; background: #fff7f0;">
             <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; flex-wrap: wrap; gap: 8px;">
               <div style="font-family:var(--mono); font-size: 14px; font-weight: 500; letter-spacing: 0.02em; text-transform: uppercase;">Active, Suspended, Recently Closed &amp; Development Diamond Assets</div>
               <div style="font-family:var(--mono); font-size: 10px; color: #6f6a62; letter-spacing: 0.1em; text-transform: uppercase;">Jun 2026 snapshot</div>
@@ -866,7 +866,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           </div>
         </div>
 
-        <div style="margin-top: 16px; border: 1px solid var(--line); padding: 16px; background: #faf7f0;">
+        <div style="margin-top: 16px; border: 1px solid var(--line); padding: 16px; background: #fff7f0;">
           <div style="font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; margin-bottom: 8px;">Recent mine closures &amp; transitions</div>
           <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; line-height:1.7;">
             <strong style="color:var(--ink);">Argyle (Australia)</strong> closed Nov 2020, was world's largest by volume, source of ~90% of pink diamonds.<sup class="r"><a href="#s29">29</a></sup><br/>
@@ -902,7 +902,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Canada -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇨🇦 Canada</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 28%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">28%</div>
                 <div style="background: #a8825a; width: 66%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">66%</div>
                 <div style="background: #8c4a2f; width: 6%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">6%</div>
@@ -911,7 +911,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Namibia -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇳🇦 Namibia</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 26%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">26%</div>
                 <div style="background: #a8825a; width: 61%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">61%</div>
                 <div style="background: #8c4a2f; width: 13%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">13%</div>
@@ -920,7 +920,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Angola -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇦🇴 Angola</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 24%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">24%</div>
                 <div style="background: #a8825a; width: 57%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">57%</div>
                 <div style="background: #8c4a2f; width: 19%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">19%</div>
@@ -929,7 +929,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- South Africa -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇿🇦 South Africa</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 22%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">22%</div>
                 <div style="background: #a8825a; width: 50%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">50%</div>
                 <div style="background: #8c4a2f; width: 28%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">28%</div>
@@ -938,7 +938,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Botswana -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇧🇼 Botswana</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 20%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">20%</div>
                 <div style="background: #a8825a; width: 47%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">47%</div>
                 <div style="background: #8c4a2f; width: 33%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">33%</div>
@@ -947,7 +947,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Russia -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇷🇺 Russia</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 19%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">19%</div>
                 <div style="background: #a8825a; width: 45%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">45%</div>
                 <div style="background: #8c4a2f; width: 36%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">36%</div>
@@ -956,7 +956,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- Zimbabwe -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇿🇼 Zimbabwe</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 6%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">6%</div>
                 <div style="background: #a8825a; width: 14%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">14%</div>
                 <div style="background: #8c4a2f; width: 80%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">80%</div>
@@ -965,7 +965,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- DR Congo -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px;">
               <div style="color: var(--ink); font-weight: 500;">🇨🇩 DR Congo</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 6%; display: flex; align-items: center; justify-content: center; color: white; font-size: 10px;">6%</div>
                 <div style="background: #a8825a; width: 14%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">14%</div>
                 <div style="background: #8c4a2f; width: 80%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">80%</div>
@@ -974,7 +974,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <!-- World avg -->
             <div style="display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; font-family:var(--mono); font-size: 11px; margin-top: 6px; padding-top: 8px; border-top: 1px dashed var(--line);">
               <div style="color: var(--ink); font-weight: 600;">World avg</div>
-              <div style="display: flex; height: 22px; background: #faf7f0; overflow: hidden;">
+              <div style="display: flex; height: 22px; background: #fff7f0; overflow: hidden;">
                 <div style="background: #7d5f3f; width: 20%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">20%</div>
                 <div style="background: #a8825a; width: 47%; display: flex; align-items: center; justify-content: center; color: #7d5f3f; font-weight: 500;">47%</div>
                 <div style="background: #8c4a2f; width: 33%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 500;">33%</div>
@@ -1111,11 +1111,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <!-- Column header line above the rows -->
           <text x="0" y="0" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" font-weight="500" letter-spacing="1">STAGE · INVENTORY DAYS HELD</text>
           <text x="520" y="0" font-family="JetBrains Mono, monospace" font-size="10" fill="#a8825a" font-weight="600" letter-spacing="1">PAYMENT TERMS</text>
-          <line x1="0" y1="6" x2="480" y2="6" stroke="#dcd4c6" stroke-width="1"/>
-          <line x1="520" y1="6" x2="700" y2="6" stroke="#dcd4c6" stroke-width="1"/>
+          <line x1="0" y1="6" x2="480" y2="6" stroke="#ecd6c3" stroke-width="1"/>
+          <line x1="520" y1="6" x2="700" y2="6" stroke="#ecd6c3" stroke-width="1"/>
 
           <!-- Faint divider line between tracks -->
-          <line x1="500" y1="14" x2="500" y2="210" stroke="#dcd4c6" stroke-width="1" stroke-dasharray="2,3"/>
+          <line x1="500" y1="14" x2="500" y2="210" stroke="#ecd6c3" stroke-width="1" stroke-dasharray="2,3"/>
 
           <!-- ============ ROW 1, Miners: ~30 days held · Cash / 30 days ============ -->
           <text x="0" y="26" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#141412">1 · Miners</text>
@@ -1235,7 +1235,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           </div>
         </div>
 
-        <div style="margin-top: 18px; border: 1px solid var(--line); padding: 20px; background: #faf7f0;">
+        <div style="margin-top: 18px; border: 1px solid var(--line); padding: 20px; background: #fff7f0;">
           <div style="font-family:var(--mono); font-size:14px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; margin-bottom: 4px;">Demand Forecast by Geography</div>
           <div style="font-family:var(--mono); font-size: 10px; text-transform:uppercase; letter-spacing:0.18em; color:#a8825a; margin-bottom:18px;">2033 share of global natural diamond PWP demand</div>
 
@@ -1246,9 +1246,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <rect x="0" y="0" width="350" height="22" fill="#141412"/>
             <rect x="350" y="0" width="84" height="22" fill="#6f6a62"/>
             <rect x="434" y="0" width="49" height="22" fill="#a8825a"/>
-            <rect x="483" y="0" width="217" height="22" fill="#dcd4c6"/>
-            <text x="6" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#e9e1d1">US 50%</text>
-            <text x="356" y="15" font-family="JetBrains Mono, monospace" font-size="10" fill="#e9e1d1">CN 12%</text>
+            <rect x="483" y="0" width="217" height="22" fill="#ecd6c3"/>
+            <text x="6" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#f4dfcb">US 50%</text>
+            <text x="356" y="15" font-family="JetBrains Mono, monospace" font-size="10" fill="#f4dfcb">CN 12%</text>
             <text x="440" y="15" font-family="JetBrains Mono, monospace" font-size="10" fill="#141412">IN 7%</text>
             <text x="489" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#141412">RoW 31%</text>
           </svg>
@@ -1259,10 +1259,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <rect x="0" y="0" width="280" height="22" fill="#141412"/>
             <rect x="280" y="0" width="210" height="22" fill="#a8825a"/>
             <rect x="490" y="0" width="140" height="22" fill="#6f6a62"/>
-            <rect x="630" y="0" width="70" height="22" fill="#dcd4c6"/>
-            <text x="6" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#e9e1d1">US 40%</text>
+            <rect x="630" y="0" width="70" height="22" fill="#ecd6c3"/>
+            <text x="6" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#f4dfcb">US 40%</text>
             <text x="286" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#141412">India 30%</text>
-            <text x="496" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#e9e1d1">China 20%</text>
+            <text x="496" y="15" font-family="JetBrains Mono, monospace" font-size="11" fill="#f4dfcb">China 20%</text>
             <text x="636" y="15" font-family="JetBrains Mono, monospace" font-size="10" fill="#141412">RoW 10%</text>
           </svg>
 
@@ -1489,7 +1489,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s55"><b>De Beers Group</b>, "Production Report for the Second Quarter of 2026" and "Interim financial results for 2026", Jul 2026: Q2 sales 7.1 m ct, $665 m from three sights; H1 rough sales $1.3 bn (−23%); consolidated volume 12.4 m ct; underlying EBITDA loss $113 m; unit cost c.$80/ct; Venetia production pause proposed. <a href="https://www.debeersgroup.com/news-insights/latest-group-news/2026/production-report-for-the-second-quarter-of-2026" target="_blank">debeersgroup.com</a> <span class="c c-h">High</span></li>
 <li id="s56"><b>Stienhardt</b>, "What Is Happening at De Beers in 2026", Jul 2026, citing Reuters and Bloomberg: July 2026 sale brought some of the deepest official rough price cuts on record; move to one-line invoicing; De Beers had run 5–50% above the secondary market by category; Venetia two-year pause. Secondary. <a href="https://stienhardt.com/blogs/education/what-is-happening-at-de-beers-2026" target="_blank">stienhardt.com</a> <span class="c c-m">Med</span></li>
 <li id="s57"><b>Heera Zhaveraat / Wikipedia</b>, "De Beers' Rough Diamond Production Rises 88% in Q2 2026", Jul 2026: fifth cycle 4.5 m ct at $154/ct (from $145). Wikipedia "Petra Diamonds", Oct 2026: subsidiary faced compulsory winding-up over £5.65 m corporation tax; refinancing sought. <a href="https://heerazhaveraat.com/de-beers-rough-diamond-production-rises-88-in-q2-2026/" target="_blank">heerazhaveraat.com</a> <span class="c c-m">Med</span></li>
-<li id="s58"><b>Reuters / MINING.com; Miningmx; JCK; Forbes</b>, 9–10 Nov 2026: President Duma Boko, State of the Nation address, Gaborone, 9 Nov 2026, named the Global Diamond Consortium as Botswana's preferred bidder for Anglo American's 85% of De Beers; Botswana's stake to rise from 15% to 30%, "the single largest shareholder"; Namibia and Angola to participate; Anglo "notes the statement" and is working towards agreements; GDC chair Gareth Penny said the consortium is moving to finalise; Richemont reported in talks to join. <a href="https://www.mining.com/web/botswana-to-double-de-beers-holding-under-anglo-stake-sale-president-says" target="_blank">mining.com (Reuters)</a> · <a href="http://www.miningmx.com/2026-11-09-penny-says-consortium-to-finalise-de-beers-deal-with-anglo/" target="_blank">miningmx.com</a> · <a href="https://www.jckonline.com/editorial-article/botswana-de-beers-consortium/" target="_blank">jckonline.com</a> · <a href="https://www.forbes.com/sites/katematthams/2026/11/09/botswana-major-de-beers-shareholder-in-global-diamond-consortium-deal/" target="_blank">forbes.com</a> <span class="c c-h">High</span></li>
+<li id="s58"><b>Reuters / MINING.com; Miningmx; JCK; Forbes</b>, 9–10 Nov 2026: President Duma Boko, State of the Nation address, Gaborone, 9 Nov 2026, named the Global Diamond Consortium as Botswana's preferred bidder for Anglo American's 85% of De Beers; Botswana's stake to rise from 15% to 30%, "the single largest shareholder"; Namibia and Angola to participate; Anglo "notes the statement" and is working towards agreements; GDC chair Gareth Penny said the consortium is moving to finalise; Richemont reported in talks to join. <a href="https://www.mining.com/web/botswana-to-double-de-beers-holding-under-anglo-stake-sale-president-says" target="_blank">mining.com (Reuters)</a> · <a href="http://www.miningmx.com/2026-11-09-penny-says-consortium-to-finalise-de-beers-deal-with-anglo/" target="_blank">miningmx.com</a> · <a href="https://www.jckonline.com/editorial-article/botswana-de-beers-consortium/" target="_blank">jckonline.com</a> · <a href="https://www.forbes.com/sites/katematthams/2026/11/09/botswana-major-de-beers-shareholder-in-global-diamond-consortium-deal/" target="_blank">forbes.com</a> <span class="c c-h">High</span></li> <li id="s59"><b>Miningmx</b>, "Penny says consortium to finalise De Beers deal with Anglo", 9 Nov 2026. GDC hopes to finalise agreements "as soon as possible"; Anglo working towards binding transaction documents. <a href="http://www.miningmx.com/2026-11-09-penny-says-consortium-to-finalise-de-beers-deal-with-anglo/" target="_blank">miningmx.com</a> <span class="c c-h">High</span></li> <li id="s60"><b>Mining.com</b>, "Angola's $180 million De Beers bid puts $1.8 billion value in play", 20 Nov 2026. Endiama CEO disclosed the amount on 20 November without specifying how the stake would be acquired; Botswana seeking 30%. <a href="https://www.mining.com/angolas-180-million-de-beers-bid-puts-1-8-billion-value-in-play/" target="_blank">mining.com</a> <span class="c c-h">High</span></li> <li id="s61"><b>Rapaport</b>, "De Beers Holds Prices Steady at Small October Sight", Nov 2026. Prices stable; low volumes after July price cut; next year's allocations expected in December. Sight 10 dates (30 November–4 December) from "De Beers Announces 2026 Sight Dates". <a href="https://rapaport.com/?p=64441" target="_blank">rapaport.com</a> <span class="c c-h">High</span></li> <li id="s62"><b>JCK</b>, 16 Nov 2026. GJEPC data for October 2026: cut and polished diamonds +10.5% to $1.13bn, April–October −4.5% at $6.95bn; Diwali calendar effect. <a href="https://www.jckonline.com/?p=248503" target="_blank">jckonline.com</a> <span class="c c-h">High</span></li>
 </ol></details>
 <div class="note"><b>Changes in this refresh, 20 Oct 2026.</b> Natural Diamonds split into two briefs. This one carries Sections I–II and the midstream panel unchanged from 19 October, with a new note on sights and tenders, the supply half of the outlook with the Mine Closure Watch and the De Beers ownership panel, and an indicators table. Sources renumbered in order of first citation; no figures changed.</div></section>
 </details>
@@ -1592,7 +1592,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
   let svgHTML = '';
   gridVals.forEach(v => {
     const y = P.t + innerH - (v / maxY) * innerH;
-    svgHTML += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#dcd4c6" stroke-width="0.5" />`;
+    svgHTML += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#ecd6c3" stroke-width="0.5" />`;
     svgHTML += `<text x="${P.l - 8}" y="${y + 3}" font-family="JetBrains Mono" font-size="10" fill="#6f6a62" text-anchor="end">${v}</text>`;
   });
 
@@ -1624,7 +1624,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
 
   natural.forEach((v, i) => {
     const [x, y] = toPoint(v, i);
-    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#faf7f0" stroke="#141412" stroke-width="1.5" />`;
+    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#fff7f0" stroke="#141412" stroke-width="1.5" />`;
   });
 
   let labLine = '';
@@ -1636,7 +1636,7 @@ const lab     = [4,   6,   9,   14,  17,  26,  30];
 
   lab.forEach((v, i) => {
     const [x, y] = toPoint(v, i);
-    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#faf7f0" stroke="#a8825a" stroke-width="1.5" />`;
+    svgHTML += `<circle cx="${x}" cy="${y}" r="3" fill="#fff7f0" stroke="#a8825a" stroke-width="1.5" />`;
   });
 
   const [lxN, lyN] = toPoint(natural[natural.length - 1], natural.length - 1);

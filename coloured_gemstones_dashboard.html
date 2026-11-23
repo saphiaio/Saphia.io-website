@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -222,7 +222,7 @@ svg text{font-size:10px}
 .section-teal     .panel-head .tag-line{color:var(--mute)}
 /* ===== Metrics grid (key numbers) ===== */
   .metrics{display:grid;grid-template-columns:repeat(4, 1fr);gap:18px}
-.metric{padding:16px 18px;border:1px solid #a8825a;background:#faf7f0}
+.metric{padding:16px 18px;border:1px solid #a8825a;background:#fff7f0}
 .metric .label{font-size:11px;text-transform:uppercase;letter-spacing:0.14em;color:#a8825a;margin-bottom:8px;line-height:1.4}
 .metric .value{font-size:28px;font-weight:600;line-height:1.05;color:#141412}
 .metric .value .unit{font-size:12px;font-weight:400;color:#a8825a;margin-left:6px;text-transform:uppercase;letter-spacing:0.1em}
@@ -239,7 +239,7 @@ svg text{font-size:10px}
   .stone-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:20px}
 .stone-grid.cols-3{grid-template-columns:repeat(3, 1fr)}
 .stone-grid.cols-4{grid-template-columns:repeat(4, 1fr)}
-.stone-card{border:1px solid #a8825a;padding:18px 20px;background:#faf7f0;border-top:3px solid #a8825a}
+.stone-card{border:1px solid #a8825a;padding:18px 20px;background:#fff7f0;border-top:3px solid #a8825a}
 /* Per-stone accent strip on top */
   .stone-card.ruby{border-top-color:var(--line)}
 .stone-card.sapphire{border-top-color:var(--line)}
@@ -392,7 +392,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -632,7 +632,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           </tr>
         </tbody>
       </table></div>
-      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:12px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:12px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Read this before comparing.</strong> Each row above measures something <em>structurally different</em>: rough mine-gate is what miners earn before cutting; retail is what jewellery sells at consumer level; auction records are headline trophy-stone prices for individual pieces. Paid market reports' "retail jewellery" estimates vary 5× across reputable firms, this dashboard previously used a $33bn figure that was likely an "all gemstones" number mislabelled as "coloured gem retail." We have removed that figure. <strong style="color: var(--ink);">The honest answer is: the coloured-gem retail jewellery market is somewhere between $2bn and $10bn globally, but no figure in that range has the methodological transparency to be cited as authoritative.</strong>
       </div>
     </div>
@@ -699,7 +699,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
       </div>
 
       <!-- Gemfields sub-card -->
-      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #faf7f0; margin-bottom: 18px;">
+      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #fff7f0; margin-bottom: 18px;">
         <div style="display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px;">
           <div style="font-family:var(--mono); font-size: 16px; font-weight: 600; color: var(--mute); letter-spacing: 0.01em;">Gemfields Group</div>
           <div style="font-family:var(--mono); font-size: 10px; color: #a8825a; letter-spacing: 0.16em; text-transform: uppercase;">LSE: GEM · JSE: GML · Founded 2008</div>
@@ -740,7 +740,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
       </div>
 
       <!-- Fura Gems sub-card -->
-      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #faf7f0;">
+      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #fff7f0;">
         <div style="display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px;">
           <div style="font-family:var(--mono); font-size: 16px; font-weight: 600; color: var(--mute); letter-spacing: 0.01em;">Fura Gems</div>
           <div style="font-family:var(--mono); font-size: 10px; color: #a8825a; letter-spacing: 0.16em; text-transform: uppercase;">TSXV: FURA · OTC: FUGMF · Founded Jan 2017</div>
@@ -784,7 +784,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
       </div>
 
       <!-- Grizzly Mining sub-card -->
-      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #faf7f0; margin-top: 18px;">
+      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #fff7f0; margin-top: 18px;">
         <div style="display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px;">
           <div style="font-family:var(--mono); font-size: 16px; font-weight: 600; color: var(--mute); letter-spacing: 0.01em;">Grizzly Mining</div>
           <div style="font-family:var(--mono); font-size: 10px; color: #a8825a; letter-spacing: 0.16em; text-transform: uppercase;">Private · Founded 1997 · Kitwe, Zambia</div>
@@ -820,7 +820,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
       </div>
 
       <!-- Belmont Emeralds sub-card -->
-      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #faf7f0; margin-top: 18px;">
+      <div style="border: 1px solid var(--line); padding: 18px 20px; background: #fff7f0; margin-top: 18px;">
         <div style="display: flex; flex-direction: column; gap: 4px; margin-bottom: 4px;">
           <div style="font-family:var(--mono); font-size: 16px; font-weight: 600; color: var(--mute); letter-spacing: 0.01em;">Belmont Emeralds</div>
           <div style="font-family:var(--mono); font-size: 10px; color: #a8825a; letter-spacing: 0.16em; text-transform: uppercase;">Private · Operational since 1978 · Itabira, Minas Gerais, Brazil</div>
@@ -1025,7 +1025,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </tbody>
       </table></div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Trade flow synthesis.</strong> A typical "Mozambican ruby" journey: <em>mined</em> in Cabo Delgado (Gemfields/Fura) → <em>sold</em> at auction (Singapore/Dubai/Bangkok) → <em>heated &amp; cut</em> in Chanthaburi → <em>certified</em> in Switzerland (Gübelin/SSEF) → <em>set</em> by maison in Geneva/Paris/Rome → <em>retailed</em> in Hong Kong, New York, or the Gulf. A "Zambian emerald" journey: <em>mined</em> at Kagem/Grizzly → <em>auctioned</em> Singapore/Dubai → <em>cut</em> in Jaipur → <em>certified</em> by GIA/Gübelin → <em>set</em> by Bulgari/Cartier → retailed globally. Four geographies, four specialisms, one continuous value chain.
       </div>
     </div>
@@ -1276,7 +1276,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The trade convention.</strong> Top-tier auction lots typically carry certificates from <em>at least two</em> of these three labs, often all three. A stone without any of these certificates trades at a meaningful discount, regardless of apparent quality. For the highest-value stones (>$1M/ct), a Gübelin certificate alone is the de-facto requirement.
       </div>
     </div>
@@ -1490,7 +1490,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">A reading note on like-for-like.</strong> Unlike diamonds, coloured-gemstone revenue is rarely disclosed separately by these maisons. LVMH reports Watches &amp; Jewellery as one €10.58bn segment; Richemont reports Jewellery Maisons as one €15.33bn segment. Coloured stones are estimated to account for 30–50% of high-jewellery (top-end) revenue at Bulgari, Van Cleef and Cartier, and a smaller share at brands diamond-led brands like Harry Winston. Hard figures are not publicly disclosed.
       </div>
     </div>
@@ -1551,7 +1551,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#a8825a; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The trade reality.</strong> Unlike lab-grown diamonds (which now command ~14% of US jewellery market value), <em>synthetic coloured gemstones remain a niche</em>. Reasons: (1) coloured stones already cost a fraction of fine diamond at the entry level, less price-arbitrage incentive for synthetic; (2) the natural-stone narrative for ruby, sapphire and emerald is built on <em>origin</em> (Mogok, Kashmir, Muzo), something a lab cannot replicate; (3) consumer awareness of synthetic coloured stones is materially lower than awareness of lab-grown diamonds.
       </div>
     </div>
@@ -1591,7 +1591,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         <p style="margin-bottom: 12px;"><strong style="color: var(--ink);">2 · Origin certification expansion <span class="c c-x">Hyp</span>.</strong> GIA's Jan 2026 expansion to opal, peridot, and demantoid garnet brings scientific provenance to stones previously sold without it. <em>Hypothesis:</em> this could push prices upward for documented top-quality material, though this is the typical pattern observed historically for ruby/sapphire origin certificates, it has not yet been tested for these specific stone categories.<sup class="r"><a href="#s6">6</a></sup></p>
         <p style="margin-bottom: 12px;"><strong style="color: var(--ink);">3 · Blockchain provenance <span class="c c-x">Hyp</span>.</strong> Fura Gems publicly champions blockchain-backed mine-to-market traceability, the first coloured-gemstone miner to do so at scale. <em>Hypothesis:</em> if this becomes industry-standard, it may compress the price gap between certificated and uncertificated stones. <em>This is an analyst hypothesis only, not yet observed in market prices.</em> Adoption beyond Fura has been limited; consumer awareness of blockchain provenance in jewellery remains low.<sup class="r"><a href="#s16">16</a></sup></p>
         <p><strong style="color: var(--ink);">4 · RJC standards extension.</strong> The Responsible Jewelry Council has extended its Code of Practices Standard to explicitly cover rubies, emeralds and sapphires. Luxury houses (Bulgari RJC member since 2006) increasingly require certified-sourcing audits from suppliers. <span class="c c-m">Med</span>, verified policy change; market impact still developing.<sup class="r"><a href="#s20">20</a></sup></p>
-        <p style="margin-bottom: 0; margin-top: 14px; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);"><strong style="color: var(--ink);">A note on 2025's reversal.</strong> Three of the four forecasts above (CAGR projections, rough-trade growth, certification price effects) are <em>hypotheses or paid-report estimates</em>, not observed trends. The 2025 USGS data point, a 44% drop in US gemstone imports, is the freshest hard observation, and it contradicts the smooth-growth narrative that many of these forecasts assume. Readers should weight near-term forecasts accordingly.</p>
+        <p style="margin-bottom: 0; margin-top: 14px; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);"><strong style="color: var(--ink);">A note on 2025's reversal.</strong> Three of the four forecasts above (CAGR projections, rough-trade growth, certification price effects) are <em>hypotheses or paid-report estimates</em>, not observed trends. The 2025 USGS data point, a 44% drop in US gemstone imports, is the freshest hard observation, and it contradicts the smooth-growth narrative that many of these forecasts assume. Readers should weight near-term forecasts accordingly.</p>
       </div>
     </div>
 

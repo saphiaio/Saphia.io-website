@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -213,12 +213,12 @@ svg text{font-size:10px}
 .n{text-align:right;font-family:var(--sans);white-space:nowrap;color:#8c4a2f}
 .bars{margin:14px 0 26px;font-family:var(--sans);font-size:12px;max-width:640px}
 .bars .r{display:grid;grid-template-columns:110px 1fr 110px;gap:12px;align-items:center;margin:7px 0}
-.bars .bar{height:12px;background:#dcd4c6;position:relative}
+.bars .bar{height:12px;background:#ecd6c3;position:relative}
 .bars .bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#a8825a,#8c4a2f)}
 .bars .bar i.v{background:linear-gradient(90deg,#3f6470,#7f7a70)}
 .bars .v{text-align:right;color:#141412}
 .card .v{font-family:var(--sans);font-size:22px;font-weight:600;color:#8c4a2f}
-.era{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:11px 0;border-bottom:1px dotted #dcd4c6;max-width:78ch}
+.era{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:11px 0;border-bottom:1px dotted #ecd6c3;max-width:78ch}
 .era .y{font-family:var(--sans);font-weight:600;color:#8c4a2f;font-size:13px;padding-top:2px}
 .era .t{font-size:15px;font-family:var(--sans);color:var(--ink);white-space:normal;border:0;background:none;padding:0;margin-left:0;line-height:1.5;overflow-wrap:break-word}
 @media(max-width:860px){
@@ -338,7 +338,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -377,7 +377,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Metals, Energy &amp; Strategic Materials</a></div>
   <div class="brief-head">
     <h1>Copper</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: futures · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Accessible: regular pricing and an established route, with one material limit. Not a view on return.">Σ4</span><span class="n">Accessible</span><div class="m">Route: futures · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">Origins</div>Chile · Peru · DR Congo · China · United States</div>
@@ -403,10 +403,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
-  <p class="regime">ICSG has swung back to a 2026 surplus, yet the price holds within 5% of its September record: the metal is plentiful in the wrong country. Grasberg's full return has slipped to 2028.<sup class="r"><a href="#s19">19</a></sup><span class="c c-h">High</span></p>
-  <p class="since">LME cash settled $13,992/t on 10 November (three-month $13,830), off the 17 August high of $14,850 but +15.6% for the year at end-October; LME stocks have risen from 145,000 t in January to 317,000 t. COMEX touched a four-month low near $6.20/lb. ICSG has mine output down 0.9% January–August with Indonesian concentrate −29% and DRC −26%. Goldman raised its end-2026 target to $14,700.<sup class="r"><a href="#s37">37</a></sup><sup class="r"><a href="#s38">38</a></sup></p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">Fund liquidation, not surplus metal: LME cash settled $12,230.50 on 20 November, about 13% below its level ten days earlier, while China's import premium reached a record.<sup class="r"><a href="#s39">39</a> <a href="#s40">40</a></sup><span class="c c-h">High</span></p>
+  <p class="since">On 18 November three-month copper fell 5.5% to $12,502.50, the largest one-day fall since April 2025 and the lowest since 7 April; the official prices on 20 November were $12,230.50 cash and $12,237 three-month, with LME stocks at 332,025 t.<sup class="r"><a href="#s39">39</a></sup><sup class="r"><a href="#s40">40</a></sup> Stocks held near 327,500 t through the fall, and Goldman estimates net bullish positions across the LME and COMEX fell from about 21% of open contracts at end-September to 9% in early November.<sup class="r"><a href="#s40">40</a></sup> In China the Yangshan premium was assessed at a record $500/t on 19 November and SHFE stocks fell about 18% in a week to 27,642 t.<sup class="r"><a href="#s40">40</a></sup> COMEX fell 5.9% to $5.63/lb on 18 November as the odds of a 15% US refined-copper tariff faded and the COMEX–LME gap closed to about parity.<sup class="r"><a href="#s40">40</a></sup></p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ4</h2>
   <div class="why">
     <div><p>Exposure runs through LME and COMEX futures or ETFs, which are priced continuously and exit within days. Holding through futures carries roll costs and contango risk, the one material limit. Physical cathode is impractical for most portfolios.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -572,7 +572,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s34"><b>London Metal Exchange</b>, "LME Copper contract specifications", prompt dates daily to 3 months, weekly 3–6 months, monthly 7–123 months; tick $0.50/t. <a href="https://www.lme.com/metals/non-ferrous/lme-copper/contract-specifications" target="_blank">lme.com</a> <span class="c c-h">High</span></li>
 <li id="s35"><b>Recycling Today</b>, "LME reports active Q2 2026", 17 Jul 2026, LME ADV over 810,000 lots/day; copper 168,000 lots/day (+0.3% y/y); COMEX–LME spread near 14 c/lb. <a href="https://www.recyclingtoday.com/news/london-metal-exchange-aluminum-copper-adv-activity-q2-2026-wray-bond/" target="_blank">recyclingtoday.com</a> <span class="c c-m">Med</span></li>
 <li id="s36"><b>Shanghai Metals Market</b>, "SMM Copper Morning Briefing", 23 Oct 2026, LME ADV January–September 2026 +16% y/y, cited at LME Week. <a href="https://news.metal.com/newscontent/104174105" target="_blank">news.metal.com</a> <span class="c c-m">Med</span></li>
- <li id="s37"><b>Westmetall</b>, LME copper cash settlement and stocks, 2–10 Nov 2026. <a href="https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash" target="_blank">westmetall.com</a> <span class="c c-h">High</span></li> <li id="s38"><b>Averin</b>, "Copper holds a 15.6% gain for 2026", 3 Nov 2026, citing LME via Westmetall, ICSG, Goldman Sachs 20 Oct. <a href="https://averin.com/en/journal/ruslan-averin-commodity-supercycle-copper-metals-deficit-oil-november-2026" target="_blank">averin.com</a> <span class="c c-m">Med</span></li> </ol></details>
+ <li id="s37"><b>Westmetall</b>, LME copper cash settlement and stocks, 2–10 Nov 2026. <a href="https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash" target="_blank">westmetall.com</a> <span class="c c-h">High</span></li> <li id="s38"><b>Averin</b>, "Copper holds a 15.6% gain for 2026", 3 Nov 2026, citing LME via Westmetall, ICSG, Goldman Sachs 20 Oct. <a href="https://averin.com/en/journal/ruslan-averin-commodity-supercycle-copper-metals-deficit-oil-november-2026" target="_blank">averin.com</a> <span class="c c-m">Med</span></li> <li id="s39"><b>Westmetall</b>, "Market data: LME copper cash settlement, three-month and stocks", 20 Nov 2026. Cash $12,230.50; three-month $12,237.00; LME stocks 332,025 t (+4,500). <a href="https://www.westmetall.com/en/markdaten.php?action=table&amp;field=LME_Cu_cash" target="_blank">westmetall.com</a> <span class="c c-h">High</span></li> <li id="s40"><b>Crux Investor</b>, "Fund Selling Drives Copper to Seven-Month Low as Premiums Hit Records", 20 Nov 2026. Citing Reuters, SMM and Goldman Sachs: −5.5% to $12,502.50 on 18 November; LME stocks near 327,500 t; fund positioning 21% to 9%; Yangshan $500/t; SHFE 27,642 t; COMEX $5.63/lb; tariff odds. Secondary compilation. <a href="https://www.cruxinvestor.com/posts/fund-selling-drives-copper-to-seven-month-low-as-premiums-hit-records" target="_blank">cruxinvestor.com</a> <span class="c c-m">Med</span></li> </ol></details>
   <div class="note"><b>Changes in this refresh, 19 Oct 2026.</b> Brief: date, regime and "Since last update" rewritten. Intro and headline figures: ICSG −150 kt replaced by +104 kt (14 Oct 2026); Grasberg lost-tonnage figure replaced by the 2028 full-capacity date. Section I: ICSG April and October 2026 and Wood Mackenzie rows added; the stale deficit headline corrected in place; stock-maldistribution and TC/RC paragraphs added; price paragraph added. Section II: ledger extended from Oct 2025 to Oct 2026 with the Block Cave restart and the 2028 delay. Section IV: Anglo–Teck and Freeport rows updated. Section V: tariff scope corrected (cathode was never covered by the 50% rate), the pending cathode decision and US stock build added as rows. Section VI: three indicator rows updated. Sources 19–32 added; 41 new sourced figures; two corrections logged.</div>
 </section>
 

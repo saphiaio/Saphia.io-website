@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe6; --ink:#141412; --mute:#6f6a62; --line:#dcd4c6; --rule:#e6dfd2;
-  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#faf7f0;
-  --high:#3f6b47; --med:#8a6a1c; --low:#9b4a22; --hyp:#5a4b8a;
+  --paper:#fcede0; --ink:#141412; --mute:#6f6a62; --line:#ecd6c3; --rule:#f3e2d4;
+  --bronze:#a8825a; --bronze-lo:#7d5f3f; --surface:#fff7f0;
+  --high:#3f6b47; --med:#7a5d16; --low:#9b4a22; --hyp:#5a4b8a;
   /* categorical series ramp, for data series only, never for confidence */
   --s1:#a8825a; --s2:#8c4a2f; --s3:#3f6470; --s4:#7f7a70; --s5:#5c6b45;
-  --chart-fill:#e9e1d1;   /* a tint that reads against the page, for map and area fills */
+  --chart-fill:#f4dfcb;   /* a tint that reads against the page, for map and area fills */
   --display:'EB Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:ui-monospace,monospace;
   --maxw:1280px;
 }
@@ -35,7 +35,7 @@ p{max-width:74ch;margin:0 0 16px}
 em{font-style:italic}
 
 /* masthead */
-.mast{position:sticky;top:0;z-index:20;background:rgba(244,239,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+.mast{position:sticky;top:0;z-index:20;background:rgba(252,237,224,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
 .mast .in{max-width:var(--maxw);margin:0 auto;padding:16px 32px;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
 .mark{font-family:var(--display);font-size:24px;letter-spacing:.14em;white-space:nowrap}
 .mark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--mute);margin-top:1px}
@@ -207,11 +207,11 @@ svg text{font-size:10px}
   .metric .value .conf{margin-left:8px;align-self:center}
 /* ===== Price tracker table ===== */
   .price-tracker{width:100%;border-collapse:collapse;margin-top:14px;font-size:12px}
-.price-tracker thead th{text-align:left;padding:10px 12px;background:#faf7f0;border-bottom:2px solid var(--ink);font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#6f6a62}
+.price-tracker thead th{text-align:left;padding:10px 12px;background:#fff7f0;border-bottom:2px solid var(--ink);font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#6f6a62}
 .price-tracker thead th.r, .price-tracker tbody td.r{text-align:right}
 .price-tracker tbody td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
 .price-tracker tbody tr:last-child td{border-bottom:none}
-.price-tracker tbody tr:hover{background:#faf7f0}
+.price-tracker tbody tr:hover{background:#fff7f0}
 .price-tracker .size-tag{font-weight:600;color:var(--ink)}
 .price-tracker .method-tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:2px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase}
 .price-tracker .method-hpht{color:var(--mute);background:rgba(90,75,138, 0.1)}
@@ -221,7 +221,7 @@ svg text{font-size:10px}
 .price-tracker .markup{color:#6f6a62;font-size:11px}
 /* ===== Risk dashboard grid ===== */
   .risk-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:14px;margin-top:14px}
-.risk-card{padding:16px 18px;background:#faf7f0;border:1px solid var(--line);border-top:3px solid #6f6a62}
+.risk-card{padding:16px 18px;background:#fff7f0;border:1px solid var(--line);border-top:3px solid #6f6a62}
 .risk-card.risk-high{border-top-color:var(--line)}
 .risk-card.risk-elevated{border-top-color:var(--line)}
 .risk-card.risk-moderate{border-top-color:var(--line)}
@@ -265,7 +265,7 @@ svg text{font-size:10px}
 .section-forest  .panel-head .tag-line{color:var(--mute)}
 /* ===== Metrics ===== */
   .metrics{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:14px}
-.metric{padding:16px 18px;background:#faf7f0;border:1px solid var(--line)}
+.metric{padding:16px 18px;background:#fff7f0;border:1px solid var(--line)}
 .metric .label{font-size:10px;color:#6f6a62;letter-spacing:0.16em;text-transform:uppercase;margin-bottom:8px}
 .metric .value{font-size:24px;font-weight:600;letter-spacing:-0.01em;color:var(--ink);line-height:1.1}
 .metric .value .unit{font-size:11px;font-weight:400;color:#6f6a62;margin-left:6px;letter-spacing:0.04em}
@@ -283,7 +283,7 @@ svg text{font-size:10px}
 .stone-grid.cols-2{grid-template-columns:repeat(auto-fit, minmax(360px, 1fr))}
 .stone-grid.cols-3{grid-template-columns:repeat(auto-fit, minmax(280px, 1fr))}
 .stone-grid.cols-4{grid-template-columns:repeat(auto-fit, minmax(220px, 1fr))}
-.stone-card{padding:18px 20px;background:#faf7f0;border:1px solid var(--line);border-top:3px solid var(--line)}
+.stone-card{padding:18px 20px;background:#fff7f0;border:1px solid var(--line);border-top:3px solid var(--line)}
 .stone-name{font-size:15px;font-weight:600;letter-spacing:0.01em;margin-bottom:4px}
 .stone-tag{font-size:10px;color:#6f6a62;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .stone-stat{display:flex;justify-content:space-between;gap:14px;font-size:11px;margin-bottom:7px;line-height:1.55}
@@ -405,7 +405,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .axes .k a:hover{color:var(--ink);border-color:var(--bronze)}
 .axrow{min-width:0;display:flex;flex-direction:column;gap:8px}
 .axrow .axl{font-size:13.5px;color:var(--ink)}
-.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #cfc6b6;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
+.dots{display:flex;gap:5px}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae;box-sizing:border-box}.dots i.on{background:var(--bronze);border-color:var(--bronze)}
 .axrow .axv{font-family:var(--sans);font-size:13.5px;color:var(--bronze-lo);font-weight:500}
 .axrow .axq{font-size:13px;color:var(--mute);line-height:1.45}
 .factors>div{grid-template-columns:1fr 70px 30px}
@@ -444,7 +444,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Gems &amp; Jewellery</a></div>
   <div class="brief-head">
     <h1>Lab-Grown Diamonds</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Restricted: no regular pricing; exit through a closed or occasional route. Not a view on return.">Σ2</span><span class="n">Restricted</span><div class="m">Route: growers and retailers · 11 Nov 2026</div></div>
+    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Restricted: no regular pricing; exit through a closed or occasional route. Not a view on return.">Σ2</span><span class="n">Restricted</span><div class="m">Route: growers and retailers · 23 Nov 2026</div></div>
   </div>
   <div class="facts">
     <div><div class="k">Origins</div>India (Surat) · China (Henan) · United States · Singapore</div>
@@ -470,10 +470,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
     <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
-  <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
-  <p class="regime">The wholesale floor has been found; retail is still falling toward it. Volume is the growth story: India's polished lab-grown exports +41% in September while natural fell.<sup class="r"><a href="#s32">32</a></sup><span class="c c-h">High</span></p>
-  <p class="since">Screened 11 November 2026: the De Beers sale status was updated on 9 November (Botswana names GDC preferred bidder, stake to 30%); no new LGD price data since the June De Beers report.</p>
-  <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
+  <div class="regime-k"><span>Price regime</span><span>As of 23 Nov 2026</span></div>
+  <p class="regime">The wholesale floor has been found, and retail asking prices have stopped falling for now: a 1 ct averaged $541–554 in mid-November against $502–508 a month earlier. Volume is still the growth story: India's polished lab-grown exports rose 81% in October.<sup class="r"><a href="#s37">37</a> <a href="#s39">39</a></sup><span class="c c-m">Med</span></p>
+  <p class="since">StoneAlgo's average asking price for a 1 ct lab-grown was $541 on 13 November, $554 on 20 November and $541 on 21 November, across roughly 325,000–350,000 listings, up from $502–508 in mid-October; the natural average on 20 November was $3,858, about seven times as much.<sup class="r"><a href="#s37">37</a></sup><sup class="r"><a href="#s38">38</a></sup> India's polished lab-grown exports were $170.5m in October, 81% above a year earlier, a comparison lengthened by Diwali falling in November this year.<sup class="r"><a href="#s39">39</a></sup> This screen found no wholesale figure newer than the third quarter. The De Beers sale has a preferred bidder but no signed agreement.</p>
+  <p class="expiry" data-expires="2026-12-23"><span class="t">Review due</span><span class="ex-s">Commentary as of 23 Nov 2026; review due 23 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ2</h2>
   <div class="why">
     <div><p>Retail and wholesale prices fall year after year, so held stones lose value and resale is close to nil. The practical route is growers and retailers, and few of them are listed or liquid. Custody and title are simple; price discovery and exit are the binding limits.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
@@ -625,7 +625,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The two-method market split.</strong> CVD held ~45% of the LGD market in 2024 (Fortune Business Insights) and is projected to grow at the highest CAGR. HPHT remains dominant for melee/small-stone production (≤1 ct), where its lower energy cost per stone wins; CVD wins for the larger, higher-clarity, near-colourless segments. As of late 2024, <strong style="color: var(--ink);">HPHT became meaningful in 1-ct polished goods</strong> as growers learned to scale up. The methods are converging on overlap zones. Edahn Golan&rsquo;s Q2 2026 methodology note confirms the current split: <strong style="color: var(--ink);">most LGD of 2 carats and above is CVD-grown</strong>, while smaller goods include both, with HPHT typically trading at a discount to CVD at the same size.<sup class="r"><a href="#s7">7</a></sup><sup class="r"><a href="#s20">20</a></sup>
       </div>
     </div>
@@ -800,7 +800,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
             <td>CVD</td>
             <td class="r"><strong style="color: var(--mute);">~11%</strong><sup class="r"><a href="#s3">3</a></sup></td>
           </tr>
-          <tr style="background: #faf7f0;">
+          <tr style="background: #fff7f0;">
             <td><span class="country"><strong>Four-country total</strong></span></td>
             <td><strong>~6.5M carats</strong></td>
             <td>&mdash;</td>
@@ -848,7 +848,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:14px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:14px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Trade-flow logic.</strong> The flows run in both directions, and the 2026 data makes the pattern concrete. India is largely self-sufficient in growing but still imports rough: Edahn Golan reports that <strong style="color: var(--ink);">rough LGD entering India in 2026 averages $15 per carat</strong>, sourced mainly from <strong style="color: var(--ink);">China</strong> (HPHT, used for 1.50 ct and smaller goods) and <strong style="color: var(--ink);">Dubai</strong> (CVD traded through the local diamond centre). Polished output then ships west to the US and Europe, or through Dubai and Hong Kong for re-export. Chinese HPHT melee historically flows to Hong Kong for sorting, then to Bangkok or Surat for setting. The producer landscape is concentrated in four countries; the trading and finishing landscape spans roughly ten hubs.<sup class="r"><a href="#s3">3</a></sup><sup class="r"><a href="#s10">10</a></sup><sup class="r"><a href="#s23">23</a></sup>
       </div>
     </div>
@@ -958,7 +958,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The producer-side oversupply problem.</strong> The combined effect of Kira's 4,000-reactor expansion, China's continued HPHT mass-production, and the broader Surat ecosystem (8,000–10,000 reactors) creates structural oversupply relative to consumer-jewellery demand. This is the underlying mechanism behind the 93% wholesale price collapse since 2020 (De Beers, Jun 2026), too many factories chasing a smaller jewellery market than the early 2020s growth projections suggested.<sup class="r"><a href="#s14">14</a></sup><sup class="r"><a href="#s19">19</a></sup>
         <br/><br/>
         <strong style="color: var(--ink);">The counter-signal to watch.</strong> Mid-2026 rough price increases from Chinese growers (+30%) and Diamond Foundry (+25%) are the first evidence of producers exercising pricing power rather than absorbing it. Read charitably, capacity is consolidating and marginal growers are exiting. Read sceptically, these are opportunistic increases against elevated retail inventory, and will not hold. Either way, it is the first data point in six years that does not fit the pure-oversupply story.<sup class="r"><a href="#s20">20</a></sup>
@@ -1117,7 +1117,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         <text x="0" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" letter-spacing="1.5">YEAR · MARKET STAGE</text>
         <text x="205" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" letter-spacing="1.5">RELATIVE VALUE</text>
         <text x="700" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#a8825a" font-weight="600" text-anchor="end" letter-spacing="1.5">WHOLESALE USD/CT</text>
-        <line x1="0" y1="22" x2="700" y2="22" stroke="#dcd4c6" stroke-width="1"/>
+        <line x1="0" y1="22" x2="700" y2="22" stroke="#ecd6c3" stroke-width="1"/>
 
         <!-- ROW 1 · 2018: $4,000/ct = bar 315px (max scale) -->
         <text x="0" y="55" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#a8825a">2018</text>
@@ -1242,7 +1242,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11.5px; color: #6f6a62; margin-top: 14px; line-height: 1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11.5px; color: #6f6a62; margin-top: 14px; line-height: 1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The retail dynamics inflection.</strong> Two key De Beers findings reshape the LGD-vs-natural framing: (1) <strong>3-carat consumer ceiling</strong>, POS data across 950 US independent jewellers shows LGD engagement-ring sales drop off sharply above 3ct ("consumers may feel LGD looks too big"). (2) <strong>Gross profit inversion</strong>, since 2022, absolute gross profit per stone has shifted back to natural diamonds. A 3ct LGD's gross profit is now <em>below</em> that of a 1-1.5ct natural diamond. Combined, these suggest LGD's substitution pressure on natural may have a natural upper bound at the 3ct size threshold, and retailer economics are starting to favour selling natural again at mid-size points.<sup class="r"><a href="#s19">19</a></sup>
       </div>
     </div>
@@ -1283,7 +1283,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Why this matters more than it looks.</strong> Grading nomenclature is the substrate on which price comparison rests. Once lab-grown stones stop carrying G/VS-style grades, direct like-for-like price comparison against natural diamonds becomes materially harder for consumers &mdash; which is precisely the outcome the natural-diamond side has been seeking. Note the practical consequence for this dashboard and for the trade generally: <em>the wholesale and retail price series below are quoted in G/VS terms because they are built on IGI-certified goods, which retain the 4Cs.</em> GIA-assessed stones from October 2025 onward are not directly comparable to them. Two grading languages now coexist in one market.<sup class="r"><a href="#s21">21</a></sup>
       </div>
     </div>
@@ -1336,7 +1336,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </tbody>
       </table></div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The asymmetry.</strong> The tariff relief for gems and diamonds flows through <strong>Annex III</strong>, which is limited to natural products that cannot be produced in the United States. <strong style="color: var(--mute);">Loose lab-grown diamonds are not in Annex III.</strong> On the GJEPC&rsquo;s reading, once the interim agreement is concluded, loose natural diamonds cut in India enter the US at <strong>0%</strong> while loose lab-grown diamonds carry <strong>18%</strong> (without the additional 6% MFN duty that applies to finished jewellery). If that holds, US trade policy will have created a structural cost advantage for natural diamonds over lab-grown that did not exist before 2025 &mdash; a policy tailwind for the natural side that is entirely separate from consumer preference. Jewellery cast in the United States remains US-origin under substantial-transformation doctrine and duty-free even where the stones are set in India.<sup class="r"><a href="#s22">22</a></sup>
         <br/><br/>
         <em>Status caveat:</em> the framework was announced 6 February 2026 and the zero-rate for natural gems is contingent on the interim agreement being concluded. Confirm the current effective rate against the Jewelers Vigilance Committee tariff tracker or GJEPC guidance before relying on it commercially.
@@ -1395,7 +1395,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Where LGD actually bites.</strong> Anglo American&rsquo;s own July 2026 statement is precise about the mechanism: lab-grown diamonds &ldquo;continued to impact demand for lower-value natural diamonds&rdquo;, adding pressure in the more price-sensitive categories, while firmer pricing at the higher-value end held the overall average price index broadly stable. De Beers&rsquo; consumer data locates the same boundary from the demand side: natural diamonds in the <strong style="color: var(--ink);">0.3&ndash;1 carat range</strong> are most affected, because that is where retail prices are closest to like-for-like and lab-grown offers a visibly larger stone. Above roughly one carat, natural sales at US independent jewellers actually returned to growth &mdash; up 4% year-on-year in Q4 2025 and 9% in Q1 2026. <em>The substitution is real but size-bounded at both ends: capped below by natural&rsquo;s retreat from small goods, and above by the 3-carat consumer ceiling.</em><sup class="r"><a href="#s24">24</a></sup><sup class="r"><a href="#s19">19</a></sup>
       </div>
     </div>
@@ -1447,7 +1447,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:18px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Three different answers to the same question.</strong> Pandora treats LGD as a growth adjacency and it has stalled at ~1% of revenue with Q1 2026 comps down 15%. Brilliant Earth treats it as core inventory and is growing revenue while margin is squeezed by <em>metal</em> prices, not stones. Signet treats it as a mix lever, 27% of merchandise sales, deployed deliberately to offset gold and tariff costs, while simultaneously repositioning Blue Nile as natural-only. The common thread across all three: <strong style="color: var(--ink);">in 2026 the binding constraint on jewellery economics is the price of gold and platinum, not the price of diamonds.</strong><sup class="r"><a href="#s25">25</a></sup><sup class="r"><a href="#s26">26</a></sup><sup class="r"><a href="#s27">27</a></sup>
       </div>
     </div>
@@ -1547,7 +1547,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </tbody>
       </table></div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:12px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:12px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">Read carefully.</strong> Most LGD ≥2 carats are CVD-grown, HPHT historically scales poorly past 1.5 ct, though that gap has been closing as HPHT producers improve. Edahn Golan notes that HPHT and CVD stones at the same size now trade at roughly similar wholesale levels, with CVD commanding a small premium for top quality. <strong style="color: var(--mute);">Retail markups of 7–9× wholesale are standard</strong>, generating gross margins of ~74%, among the highest in any jewellery category. De Beers&rsquo; market-wide figures imply a wider ratio still (~$964 retail against ~$91 wholesale, i.e. ~1,000%), because its retail index and Golan&rsquo;s wholesale list are built on different baskets. * Natural retail benchmarks reflect average G/VS quality round 1-, 2- and 3-ct stones from BriteCo / StoneAlgo 2025-26 indexes.<sup class="r"><a href="#s4">4</a></sup><sup class="r"><a href="#s19">19</a></sup>
       </div>
     </div>
@@ -1567,14 +1567,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         <svg viewBox="0 0 740 380" xmlns="http://www.w3.org/2000/svg">
           <!-- Headers -->
           <text x="0" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" letter-spacing="1.5" font-weight="600">RETAIL $/CT · 1 CARAT ROUND · NATURAL vs LGD</text>
-          <line x1="0" y1="22" x2="740" y2="22" stroke="#dcd4c6" stroke-width="1"/>
+          <line x1="0" y1="22" x2="740" y2="22" stroke="#ecd6c3" stroke-width="1"/>
 
           <!-- Chart inner area: x=40-680, y=40-310 -->
           <!-- Y-axis grid lines -->
-          <line x1="40" y1="60"  x2="680" y2="60"  stroke="#dcd4c6" stroke-width="1"/>
-          <line x1="40" y1="115" x2="680" y2="115" stroke="#dcd4c6" stroke-width="1"/>
-          <line x1="40" y1="170" x2="680" y2="170" stroke="#dcd4c6" stroke-width="1"/>
-          <line x1="40" y1="225" x2="680" y2="225" stroke="#dcd4c6" stroke-width="1"/>
+          <line x1="40" y1="60"  x2="680" y2="60"  stroke="#ecd6c3" stroke-width="1"/>
+          <line x1="40" y1="115" x2="680" y2="115" stroke="#ecd6c3" stroke-width="1"/>
+          <line x1="40" y1="170" x2="680" y2="170" stroke="#ecd6c3" stroke-width="1"/>
+          <line x1="40" y1="225" x2="680" y2="225" stroke="#ecd6c3" stroke-width="1"/>
           <line x1="40" y1="280" x2="680" y2="280" stroke="#141412" stroke-width="1"/>
 
           <!-- Y-axis labels: 0 to $6000 -->
@@ -1635,7 +1635,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <text x="555" y="192" font-family="JetBrains Mono, monospace" font-size="10" fill="#a8825a" font-style="italic">spread ▼80%</text>
 
           <!-- Legend -->
-          <rect x="40" y="325" width="660" height="42" fill="none" stroke="#dcd4c6" stroke-width="1"/>
+          <rect x="40" y="325" width="660" height="42" fill="none" stroke="#ecd6c3" stroke-width="1"/>
           <circle cx="60" cy="338" r="4" fill="#3f6b47"/>
           <text x="72" y="342" font-family="JetBrains Mono, monospace" font-size="10" fill="#141412">Natural diamond retail $/ct (1ct round, G/VS)</text>
           <circle cx="60" cy="358" r="4" fill="#5a4b8a"/>
@@ -1665,7 +1665,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         <svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
           <!-- Headers -->
           <text x="0" y="14" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" letter-spacing="1.5" font-weight="600">1-CT G/VS CVD LGD · US RETAIL PRICE STACK</text>
-          <line x1="0" y1="22" x2="760" y2="22" stroke="#dcd4c6" stroke-width="1"/>
+          <line x1="0" y1="22" x2="760" y2="22" stroke="#ecd6c3" stroke-width="1"/>
 
           <!-- Y-axis: $0 to $1000.  y=290 = 0, y=40 = $1000 -->
           <line x1="80" y1="40" x2="80" y2="290" stroke="#6f6a62" stroke-width="1"/>
@@ -1681,7 +1681,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <!-- Stage 1: Wholesale cost $105 = 26px tall (1px = $4) -->
           <!-- Bar from y=264 to y=290 -->
           <rect x="100" y="264" width="80" height="26" fill="#a8825a"/>
-          <text x="140" y="280" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#e9e1d1" text-anchor="middle">$105</text>
+          <text x="140" y="280" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#f4dfcb" text-anchor="middle">$105</text>
           <text x="140" y="310" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#141412" text-anchor="middle">Wholesale</text>
           <text x="140" y="322" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" text-anchor="middle">cost</text>
           <text x="140" y="334" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" text-anchor="middle">(IGI-cert CVD)</text>
@@ -1718,9 +1718,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
           <rect x="460" y="259" width="80" height="5" fill="#5a4b8a" fill-opacity="0.4"/>
           <rect x="460" y="240" width="80" height="19" fill="#3f6b47" fill-opacity="0.4"/>
           <rect x="460" y="76" width="80" height="164" fill="#9b4a22"/>
-          <text x="500" y="160" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#e9e1d1" text-anchor="middle">+$655</text>
-          <text x="500" y="175" font-family="JetBrains Mono, monospace" font-size="10" fill="#e9e1d1" text-anchor="middle">(76.6% gross</text>
-          <text x="500" y="186" font-family="JetBrains Mono, monospace" font-size="10" fill="#e9e1d1" text-anchor="middle">margin)</text>
+          <text x="500" y="160" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#f4dfcb" text-anchor="middle">+$655</text>
+          <text x="500" y="175" font-family="JetBrains Mono, monospace" font-size="10" fill="#f4dfcb" text-anchor="middle">(76.6% gross</text>
+          <text x="500" y="186" font-family="JetBrains Mono, monospace" font-size="10" fill="#f4dfcb" text-anchor="middle">margin)</text>
           <text x="500" y="310" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#141412" text-anchor="middle">+ Retail</text>
           <text x="500" y="322" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" text-anchor="middle">markup</text>
           <text x="500" y="334" font-family="JetBrains Mono, monospace" font-size="10" fill="#6f6a62" text-anchor="middle">(gross margin)</text>
@@ -1742,29 +1742,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 18px;">
-        <div style="padding: 12px; background: #faf7f0; border-left: 3px solid var(--mute);">
+        <div style="padding: 12px; background: #fff7f0; border-left: 3px solid var(--mute);">
           <div style="font-size: 10px; color: #6f6a62; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 4px;">Wholesale</div>
           <div style="font-size: 20px; font-weight: 600; color: var(--mute);">$105</div>
           <div style="font-size: 10px; color: #6f6a62; margin-top: 2px;">12.3% of retail</div>
         </div>
-        <div style="padding: 12px; background: #faf7f0; border-left: 3px solid var(--mute);">
+        <div style="padding: 12px; background: #fff7f0; border-left: 3px solid var(--mute);">
           <div style="font-size: 10px; color: #6f6a62; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 4px;">Certification</div>
           <div style="font-size: 20px; font-weight: 600; color: var(--mute);">$20</div>
           <div style="font-size: 10px; color: #6f6a62; margin-top: 2px;">2.3% of retail</div>
         </div>
-        <div style="padding: 12px; background: #faf7f0; border-left: 3px solid var(--mute);">
+        <div style="padding: 12px; background: #fff7f0; border-left: 3px solid var(--mute);">
           <div style="font-size: 10px; color: #6f6a62; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 4px;">Setting</div>
           <div style="font-size: 20px; font-weight: 600; color: var(--mute);">$75</div>
           <div style="font-size: 10px; color: #6f6a62; margin-top: 2px;">8.8% of retail</div>
         </div>
-        <div style="padding: 12px; background: #faf7f0; border-left: 3px solid var(--mute);">
+        <div style="padding: 12px; background: #fff7f0; border-left: 3px solid var(--mute);">
           <div style="font-size: 10px; color: #6f6a62; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 4px;">Gross margin</div>
           <div style="font-size: 20px; font-weight: 600; color: var(--mute);">$655</div>
           <div style="font-size: 10px; color: #6f6a62; margin-top: 2px;">76.6% of retail</div>
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:14px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:14px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">The takeaway.</strong> ~88% of the retail price is captured by certification, setting and retailer gross margin, only ~12% is actual stone cost. This is why retailers have been so reluctant to drop retail prices as wholesale collapsed: <em>their costs are mostly fixed (labour, certification, store rent), and the stone is now the cheapest line item</em>. Per Edahn Golan: average US retailer gross margin on 1-3 ct rounds reached <strong>~74% in Q2 2025</strong>, up ~8 pp YoY. This is unsustainable, at some point retail will reset downward, or LGDs become a near-zero-margin commodity category. <em>Costs and shares above are illustrative middle-market averages; high-end jewellers and online vendors vary considerably.</em> Two 2026 adjustments to bear in mind: certification economics have shifted (GIA&rsquo;s lab-grown assessment is priced at $15/ct, and GIA grades under 5% of the category), and for goods entering the US from India a tariff line of up to 18% now sits between wholesale and retail that this waterfall does not show.<sup class="r"><a href="#s4">4</a></sup><sup class="r"><a href="#s21">21</a></sup><sup class="r"><a href="#s22">22</a></sup>
       </div>
     </div>
@@ -1876,7 +1876,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         </div>
       </div>
 
-      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #faf7f0; border-left: 2px solid var(--mute);">
+      <div style="font-family:var(--mono); font-size: 11px; color:#6f6a62; margin-top:16px; line-height:1.65; padding: 12px 14px; background: #fff7f0; border-left: 2px solid var(--mute);">
         <strong style="color: var(--ink);">How to read this dashboard.</strong> The most acute near-term risk for LGD investors and producers is <strong style="color: var(--mute);">oversupply</strong>, observable in the 93% wholesale price collapse 2020-2026 per De Beers. The most acute consumer-side risk is <strong style="color: var(--mute);">resale value</strong>, since buyers may not realise until they try to sell that their stone has near-zero secondary value. <strong style="color: var(--mute);">Size Ceiling &amp; Margin Compression</strong> is the newest identified structural risk (De Beers Jun 2026): the 3ct consumer ceiling caps the upsell-to-larger strategy retailers have used to maintain gross profits, while gross profit per stone has already inverted in favour of natural at the 1-1.5ct vs 3ct comparison. Carbon-claim risk is rising as producers begin making consumer-facing footprint claims on contested benchmarks. Two forces are newly added or newly weighted in this edition: <strong style="color: var(--mute);">Input-Cost Inversion</strong>, because gold and platinum, not diamonds, now set the margin, and <strong style="color: var(--mute);">trade policy</strong>, folded into Regulation, because the announced US&ndash;India framework would tariff lab-grown at 18% while natural goes to zero. <em>Risk ratings are qualitative analyst assessments and should not be read as quantitative probability estimates.</em>
       </div>
     </div>
@@ -1891,7 +1891,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 <li id="s33"><b>Draco Diamond, "Diamond Price Chart 2026: Lab Grown Fell 84% in Nine Years, Natural 40%"</b>, 14 Oct 2026, citing StoneAlgo indexes accessed 14 Oct. 1 ct lab average asking $502 (listings $245–1,273) vs natural $3,820 ($805–9,850), 13%; lab 1 ct −31% from $732 (Dec 2023); −20% in three months. Secondary. <a href="https://www.dracodiamond.com/blogs/news/diamond-price-chart" target="_blank">dracodiamond.com</a> <span class="c c-m">Med</span></li>
 <li id="s34"><b>GJEPC via Diamond World and Angel One, "India's Gem and Jewellery Exports Rise 9.43% to USD 2.95 Billion in September"</b>, 14–15 Oct 2026. Polished lab-grown exports +40.72% to $151.43m (Sep), +17.08% to $685.10m (Apr–Sep), volume +26.46% to 101.77 lakh ct; cut and polished natural −5.44% to $1.29bn (Sep), −6.96% to $5.81bn (Apr–Sep) on volume +4.64%. <a href="https://www.diamondworld.net/news/indias-gem-and-jewellery-exports-rise-943-to-usd-295-billion-in-september" target="_blank">diamondworld.net</a> <span class="c c-h">High</span></li>
 <li id="s35"><b>Draco Diamond</b>, "The Downsides of Lab Grown Diamonds: Wholesale Prices Are Down 92% Since 2018", 19 Oct 2026, citing Edahn Golan Diamond Research: wholesale index −92% since July 2018, −10% in the past year; 1 ct D VVS $87/ct in Q3 2026; resale 15–20% of purchase (MadisonDia); Worthy and myGemma do not buy lab-grown; lab 61% of US centre stones in 2025. Retailer research page. <a href="https://www.dracodiamond.com/blogs/news/what-are-the-downsides-of-lab-grown-diamonds" target="_blank">dracodiamond.com</a> <span class="c c-m">Med</span></li>
-<li id="s36"><b>Reuters / MINING.com; Miningmx; The Diamond Press; Forbes</b>, 9–10 Nov 2026: President Duma Boko, State of the Nation address, Gaborone, 9 Nov 2026: Global Diamond Consortium named Botswana's preferred bidder for Anglo American's 85% of De Beers; Botswana's stake to rise from 15% to 30%; Namibia and Angola to participate; Element Six and a US technology partnership cited as part of the rationale. <a href="https://www.mining.com/web/botswana-to-double-de-beers-holding-under-anglo-stake-sale-president-says" target="_blank">mining.com (Reuters)</a> · <a href="https://www.thediamondpress.com/post/botswana-s-de-beers-deal-is-a-bet-on-tech-led-diversification" target="_blank">thediamondpress.com</a> · <a href="https://www.forbes.com/sites/katematthams/2026/11/09/botswana-major-de-beers-shareholder-in-global-diamond-consortium-deal/" target="_blank">forbes.com</a> <span class="c c-h">High</span></li>
+<li id="s36"><b>Reuters / MINING.com; Miningmx; The Diamond Press; Forbes</b>, 9–10 Nov 2026: President Duma Boko, State of the Nation address, Gaborone, 9 Nov 2026: Global Diamond Consortium named Botswana's preferred bidder for Anglo American's 85% of De Beers; Botswana's stake to rise from 15% to 30%; Namibia and Angola to participate; Element Six and a US technology partnership cited as part of the rationale. <a href="https://www.mining.com/web/botswana-to-double-de-beers-holding-under-anglo-stake-sale-president-says" target="_blank">mining.com (Reuters)</a> · <a href="https://www.thediamondpress.com/post/botswana-s-de-beers-deal-is-a-bet-on-tech-led-diversification" target="_blank">thediamondpress.com</a> · <a href="https://www.forbes.com/sites/katematthams/2026/11/09/botswana-major-de-beers-shareholder-in-global-diamond-consortium-deal/" target="_blank">forbes.com</a> <span class="c c-h">High</span></li> <li id="s37"><b>StoneAlgo</b>, "Lab Grown Diamond Prices", 20 Nov 2026. 1 ct lab-grown average $554 across 324,714 listings on 20 November ($541 on 13 November); 1 ct natural $3,858. Listing aggregator. <a href="https://www.stonealgo.com/lab-grown-diamond-prices/" target="_blank">stonealgo.com</a> <span class="c c-m">Med</span></li> <li id="s38"><b>StoneAlgo</b>, "1 Carat Lab Grown Diamond Prices", 21 Nov 2026. 1 ct lab-grown average $541 across 348,573 listings. Listing aggregator. <a href="https://www.stonealgo.com/lab-grown-diamond-prices/1-carat-lab-grown-diamond-prices/" target="_blank">stonealgo.com</a> <span class="c c-m">Med</span></li> <li id="s39"><b>JCK</b>, 16 Nov 2026. GJEPC data for October 2026: polished lab-grown exports $170.5m, +81%; cut and polished diamonds +10.5% to $1.13bn; Diwali calendar effect. <a href="https://www.jckonline.com/?p=248503" target="_blank">jckonline.com</a> <span class="c c-h">High</span></li>
 </ol></details>
 <div class="note"><b>Changes in this refresh, 20 Oct 2026.</b> Restructured into two parts: Part A, Rough (production methods, geography, producers, industrial outlook) and Part B, Polished (the price correction, retailers, Data Lab). Sections reordered and renumbered; the rough-price metric moved from the price-collapse strip into a new rough-price strip in Section III alongside the $15/ct Indian import figure. No figures or sources changed.</div></section>
 
