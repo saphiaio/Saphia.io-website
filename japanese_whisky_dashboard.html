@@ -363,6 +363,62 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 .alt .nm{font-family:var(--display);font-size:19px;line-height:1.15}.alt .gr{font-family:var(--sans);font-size:13px;color:var(--bronze-lo);font-weight:500}.alt .rw{font-size:13px;color:var(--mute);line-height:1.45}
 .alt .none{font-size:14.5px;color:var(--mute);margin:0}
 .alt .foot{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px;font-size:13.5px;color:var(--mute)}.alt .foot a{color:var(--mute);border-bottom:1px solid var(--line)}
+
+/* ===== v1.3: one opinion, four measurements ===== */
+.sbar{display:inline-flex;gap:3px;vertical-align:middle}
+.sbar i{display:block;width:26px;height:10px;border:1px solid #7d5f3f;box-sizing:border-box}
+.sbar i.on{background:#7d5f3f}
+.sbar.sm i{width:16px;height:8px}
+.ladder{display:flex;gap:4px}
+.rung{flex:1;padding:8px 2px;white-space:nowrap;border:1px solid #e3d3c2;text-align:center;font-size:11px;line-height:1.3;color:#6f6a62;font-family:'Inter',system-ui,sans-serif}
+.rung.on{background:#141412;border-color:#141412;color:#fcede0}
+.skey{display:flex;flex-direction:column;gap:8px;padding:16px 20px;border:1px solid #e3d3c2;background:#fff8f1;font-family:'Inter',system-ui,sans-serif;font-size:12px;line-height:1.4;color:#5f5a52;min-width:260px;max-width:340px}
+.skey .kl{font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.skey .kd{display:flex;justify-content:space-between;gap:12px}
+.skey .kb{display:flex;flex-wrap:wrap;gap:4px 16px;padding-top:8px;border-top:1px solid #eadccd;color:#141412}
+.skey .kb b{font-weight:600}
+.skey.inline{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 18px;max-width:none;min-width:0;padding:10px 14px}
+.skey.inline .kb{padding-top:0;border-top:0}
+.sigma{display:flex;flex-direction:column;gap:12px;padding:20px;background:#fff8f1;border:1px solid #e3d3c2}
+.sigma .sg-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+.sigma .lbl,.meas .lbl{font-family:'Inter',system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5f5a52}
+.sigma .sq{font-size:12px;color:#5f5a52}
+.sigma .sg-g{display:flex;align-items:baseline;gap:14px}
+.sigma .sg-g .g{font-family:'EB Garamond',Georgia,serif;font-size:56px;line-height:.9;color:#7d5f3f}
+.sigma .sg-g .n{font-family:'EB Garamond',Georgia,serif;font-size:26px;line-height:1.1}
+.sigma p{margin:0;font-size:13px;line-height:1.5;color:#3d3a35}
+.meas{display:flex;flex-direction:column;min-width:0}
+.meas .lbl{padding-bottom:6px}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 150px 96px;gap:8px 20px;align-items:center;padding:14px 0;border-top:1px solid #eadccd}
+.mrow:last-child{border-bottom:1px solid #eadccd}
+.mrow .mn{display:flex;flex-direction:column;min-width:0}
+.mrow .ml{font-weight:500;font-size:15px;color:#141412}
+.mrow .mq{font-size:13px;line-height:1.45;color:#5f5a52}
+.mrow .mb{font-size:13px;font-weight:500;color:#141412;white-space:nowrap}
+.mrow .mw{grid-column:1/-1;font-size:13px;line-height:1.5;color:#3d3a35;text-wrap:pretty}
+.meas.tight .mrow{grid-template-columns:minmax(0,1fr) auto auto;gap:6px 12px}.meas.tight .mq{display:none}.meas.tight .mb{min-width:84px;text-align:right}
+@media(max-width:600px){
+  .sbar i{width:20px;height:9px}
+  .rung{padding:6px 0}.rung .rl{display:none}
+  .sigma{padding:16px;gap:10px}.sigma .sg-g .g{font-size:44px}.sigma .sg-g .n{font-size:22px}
+  .mrow{grid-template-columns:minmax(0,1fr) auto auto;gap:6px 8px}
+  .mrow .mq{display:none}.mrow .mb{font-size:12px;min-width:76px;text-align:right}.mrow .mw{font-size:12.5px}
+  .skey{max-width:none}
+}
+@media print{
+  .sbar i,.rung{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .skey{break-inside:avoid}
+}
+
+.brief-head .grade .m{margin-top:0}
+.scores{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 40px;margin-top:36px;align-items:start}
+.scores .sc-head{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px}
+.scores .sc-head .pr{font-family:var(--display);font-size:24px;line-height:1.2;margin:0;max-width:30ch;text-wrap:balance}
+.scores .sc-head .pr a{display:block;margin-top:8px;font-family:var(--sans);font-size:12.5px;color:var(--mute);width:fit-content;border-bottom:1px solid var(--line)}
+.scores .sc-head .pr a:hover{color:var(--ink);border-color:var(--bronze)}
+.sigma .sg-g .def{border-bottom:0}
+@media(max-width:900px){.scores{grid-template-columns:1fr;margin-top:28px}}
+@media print{.scores{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -378,14 +434,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <div class="crumb"><a href="/markets">Markets</a> · <a href="/markets?view=family">Cellar &amp; Collectibles</a></div>
   <div class="brief-head">
     <h1>Japanese Whisky</h1>
-    <div class="grade"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ's view of how practical this asset is to hold and exit. Specialist: expert appraisal, exit over months through auction or dealers. Not a view on return.">Σ3</span><span class="n">Specialist</span><div class="m">Physical · bottled · 11 Nov 2026</div></div>
+    <div class="grade"><div class="m">Physical · bottled · 11 Nov 2026</div></div>
   </div>
+  <div class="scores" id="scores"><div class="sc-head"><p class="pr">One opinion, four measurements.<br>On every scale, more is better for the holder.<a href="/method#scores">How a market is scored →</a></p><div class="skey" role="note" aria-label="How to read the scores"><span class="kl">Reading a bar</span><span class="sbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="kd"><span>← Harder to hold</span><span>Easier to hold →</span></span><span class="kb"><span><b>1–2</b> Weak</span><span><b>3</b> Moderate</span><span><b>4–5</b> Strong</span></span></div></div><div class="sigma"><div class="sg-top"><span class="lbl">Σ grade · our opinion</span><span class="sq">How practical to own and to sell</span></div><div class="sg-g"><span class="g def" tabindex="0" data-def="Σ grade: ΣΟΦΙΑ&#x27;s opinion of how practical this asset is to own and to sell. Specialist: expert appraisal, exit over months through auction or dealers. Not a view on return, and not an average of the four measurements.">Σ3</span><span class="n">Specialist</span></div><div class="ladder" role="img" aria-label="Σ3 of 5, Specialist"><span class="rung">Σ1<span class="rl"> No route</span></span><span class="rung">Σ2<span class="rl"> Restricted</span></span><span class="rung on">Σ3<span class="rl"> Specialist</span></span><span class="rung">Σ4<span class="rl"> Accessible</span></span><span class="rung">Σ5<span class="rl"> Institutional</span></span></div><p>Expert appraisal, exit over months, real custody cost. Not a view on return, and not an average of the four measurements.</p></div><div class="meas"><span class="lbl">The four measurements · 1 to 5</span><div class="mrow"><div class="mn"><span class="ml">Ease of sale</span><span class="mq">How fast, and how cheaply, can a standard unit be sold?</span></div><span class="sbar" role="img" aria-label="Ease of sale, 3 of 5, Moderate"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="mb">3 · Moderate</span><span class="mw">Monthly online auctions, thin at the top. Calendar-auction door: monthly; thin at the top.</span></div><div class="mrow"><div class="mn"><span class="ml">Proof</span><span class="mq">Can you show what it is, and that it is yours?</span></div><span class="sbar" role="img" aria-label="Proof, 2 of 5, Weak"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="mb">2 · Weak</span><span class="mw">Refills and counterfeits. At risk: identity of pre-2021 "Japanese" whisky; refills of age statements. Check: The 2021 labelling standard, going forward; auction inspection; nothing for older labels.</span></div><div class="mrow"><div class="mn"><span class="ml">Open price</span><span class="mq">Is the price set by many hands, or by a few?</span></div><span class="sbar" role="img" aria-label="Open price, 1 of 5, Weak"><i class="on"></i><i></i><i></i><i></i><i></i></span><span class="mb">1 · Weak</span><span class="mw">Two companies, two closed stills. Suntory and Nikka set release price and allocate by ballot; the secondary premium is the gap.</span></div><div class="mrow"><div class="mn"><span class="ml">Scarcity</span><span class="mq">Can more be made if the price rises?</span></div><span class="sbar" role="img" aria-label="Scarcity, 4 of 5, Strong"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="mb">4 · Strong</span><span class="mw">Strong for age statements; weak for the category.</span></div></div></div>
   <div class="facts">
     <div><div class="k">What is covered</div>Bottled whisky distilled, matured and bottled in Japan: Suntory (Yamazaki, Hakushu, Hibiki), Nikka (Yoichi, Miyagikyo, Taketsuru), Chichibu, and the closed distilleries Karuizawa and Hanyu. Casks are covered under <a href="/rare-whisky-casks-dashboard" style="border-bottom:1px solid var(--bronze)">Rare Whisky Casks →</a>; Scotch under <a href="/scotch-whisky-dashboard" style="border-bottom:1px solid var(--bronze)">Scotch Whisky →</a></div>
     <div><div class="k">Principal markets</div>Hong Kong (Bonhams, Sotheby's) · Tokyo · London and Edinburgh (Whisky Auctioneer, Sotheby's) · New York · Taipei and Singapore; domestic retail by ballot</div>
     
   </div>
-  <div class="axes"><div class="k">Structure <a href="/method#snapshot">Four scales, 1–5 →</a></div><div class="axrow"><span class="def axl" tabindex="0" data-def="Where along the chain the power to set price sits. Low, Medium or High.">Concentration</span><span class="dots" role="img" aria-label="Concentration 5 of 5, High"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="axv">5/5 · High</span><span class="axq">two companies, two closed stills</span></div><div class="axrow"><span class="def axl" tabindex="0" data-def="Whether a standard unit can be sold, to whom, at a knowable price.">Liquidity</span><span class="dots" role="img" aria-label="Liquidity 3 of 5, Medium"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span class="axv">3/5 · Medium</span><span class="axq">monthly online auctions, thin at the top</span></div><div class="axrow"><span class="def axl" tabindex="0" data-def="Whether supply can respond to price, and over what horizon.">Scarcity</span><span class="dots" role="img" aria-label="Scarcity 4 of 5, High"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="axv">4/5 · High</span><span class="axq">for age statements; low for the category</span></div><div class="axrow"><span class="def axl" tabindex="0" data-def="Whether the thing is what the label says, and who verifies it.">Provenance risk</span><span class="dots" role="img" aria-label="Provenance risk 4 of 5, High"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="axv">4/5 · High</span><span class="axq">refills and counterfeits</span></div></div>
   <div class="hx">
     <div>
       <div class="k">Holding horizon</div>
@@ -401,7 +457,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
         <span>Time</span><span>Six to ten weeks from consignment to cash through a monthly online sale; a trophy bottle waits for a Hong Kong or London sale date and is paid 30–45 days after.<sup class="r"><a href="#s10">10</a></sup><span class="t">Derived</span><span class="c c-m">Med</span></span>
       </div>
     </div>
-    <p class="foot">Context for Liquidity, not a rating. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
+    <p class="foot">Context for Ease of sale, not a score. <a href="/method#snapshot">Definitions →</a> · Themes covering this market are listed at the end of the brief.</p>
   </div>
   <h2>Since last update</h2>
   <div class="regime-k"><span>Price regime</span><span>As of 11 Nov 2026</span></div>
@@ -410,7 +466,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
   <p class="expiry" data-expires="2026-12-11"><span class="t">Review due</span><span class="ex-s">Commentary as of 11 Nov 2026; review due 11 Dec 2026. Past-dated events are not updated.</span></p>
   <h2>Why Σ3</h2>
   <div class="why">
-    <div><p>Price discovery exists but is thin: a deep monthly auction record for standard age statements, and a handful of lots a year for the trophies, several of which failed to sell in 2024 before the 2026 record. The category was defined only in 2021 and enforced from 2024, so a bottle labelled before then may contain imported spirit, and the market now prices that distinction. Supply is controlled by two companies that allocate by ballot in Japan and ration export, which is both the source of the premium and the reason a holder cannot rely on it. Bottles are easy to store and insure, and the entry price is low; the exit for anything above a Yamazaki 18 is a consignment to a specialist and a wait for the right sale.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to hold. Not a view on return. <a href="/method#sigma">How it is judged →</a></p></div>
+    <div><p>Price discovery exists but is thin: a deep monthly auction record for standard age statements, and a handful of lots a year for the trophies, several of which failed to sell in 2024 before the 2026 record. The category was defined only in 2021 and enforced from 2024, so a bottle labelled before then may contain imported spirit, and the market now prices that distinction. Supply is controlled by two companies that allocate by ballot in Japan and ration export, which is both the source of the premium and the reason a holder cannot rely on it. Bottles are easy to store and insure, and the entry price is low; the exit for anything above a Yamazaki 18 is a consignment to a specialist and a wait for the right sale.</p><p class="note-r">The Σ grade is ΣΟΦΙΑ's opinion of how practical the asset is to own and to sell. Not a view on return, and not an average of the four measurements. <a href="/method#sigma">How it is judged →</a></p></div>
     <div class="factors"><div><span class="fl">Valuation</span><span role="img" aria-label="Valuation 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span class="fv">3/5</span></div><div><span class="fl">Exit</span><span role="img" aria-label="Exit 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span class="fv">3/5</span></div><div><span class="fl">Custody</span><span role="img" aria-label="Custody 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="fv">4/5</span></div><div><span class="fl">Title and transfer</span><span role="img" aria-label="Title and transfer 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span class="fv">3/5</span></div><div><span class="fl">Access</span><span role="img" aria-label="Access 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span class="fv">4/5</span></div><div><span class="fl">Intangible premium</span><span role="img" aria-label="Intangible premium 2 of 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span class="fv">2/5</span></div></div>
   </div>
 </div>
@@ -503,7 +559,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze);outline-off
 
 </details>
 <div class="toc-lite"><a href="#s-i"><span>I</span>The record book</a><a href="#s-ii"><span>II</span>What "Japanese whisky" means</a><a href="#s-iii"><span>III</span>Supply and allocation</a><a href="#s-iv"><span>IV</span>Risks specific to the bottle</a><a href="#s-v"><span>V</span>Indicators to monitor</a><a href="#s-vi"><span>VI</span>Sources</a></div>
-<div class="alt" aria-label="If not this, then what?"><div class="k">If not this, then what?</div><p class="q">Markets with similar scarcity and a higher Σ, and the other routes the access register lists for this one.</p><div class="grid"><a href="/access"><span class="nm">Other routes in the access register</span><span class="gr">Not graded here</span><span class="rw">Suntory (private) and Asahi equity, heavily diluted. What each owns: Beverage groups.</span></a><a href="/pgm-dashboard"><span class="nm">Platinum Group Metals</span><span class="gr">Σ5 Institutional</span><span class="rw">Scarcity 3/5 against 4/5 here; liquidity 5/5 against 3/5.</span></a><a href="/silver-dashboard"><span class="nm">Silver</span><span class="gr">Σ5 Institutional</span><span class="rw">Scarcity 3/5 against 4/5 here; liquidity 5/5 against 3/5.</span></a><a href="/fine-wine-dashboard"><span class="nm">Fine Wine</span><span class="gr">Σ4 Accessible</span><span class="rw">Scarcity 3/5 against 4/5 here; liquidity 3/5 against 3/5; same family.</span></a></div><div class="foot"><span>Computed from the published Σ and scale scores, method v1.2; the reason is the one line shown.</span><a href="/ratings-history">Grade history →</a></div></div>
+<div class="alt" aria-label="If not this, then what?"><div class="k">If not this, then what?</div><p class="q">Markets with similar scarcity and a higher Σ, and the other routes the access register lists for this one.</p><div class="grid"><a href="/access"><span class="nm">Other routes in the access register</span><span class="gr">Not graded here</span><span class="rw">Suntory (private) and Asahi equity, heavily diluted. What each owns: Beverage groups.</span></a><a href="/pgm-dashboard"><span class="nm">Platinum Group Metals</span><span class="gr">Σ5 Institutional</span><span class="rw">Scarcity 3 against 4 here; Ease of sale 5 against 3.</span></a><a href="/silver-dashboard"><span class="nm">Silver</span><span class="gr">Σ5 Institutional</span><span class="rw">Scarcity 3 against 4 here; Ease of sale 5 against 3.</span></a><a href="/fine-wine-dashboard"><span class="nm">Fine Wine</span><span class="gr">Σ4 Accessible</span><span class="rw">Scarcity 3 against 4 here; Ease of sale 3 against 3; same family.</span></a></div><div class="foot"><span>Computed from the published Σ grade and four measurements, method v1.3; the reason is the one line shown.</span><a href="/ratings-history">Grade history →</a></div></div>
 <div class="related" aria-label="Related markets"><div class="k">Related markets</div><div class="rel"><a href="/scotch-whisky-dashboard"><span class="nm">Scotch Whisky</span><span class="rwhy">Age statements, brand owners</span></a><a href="/rare-whisky-casks-dashboard"><span class="nm">Rare Whisky Casks</span><span class="rwhy">Cask ownership risk</span></a><a href="/cigars-dashboard"><span class="nm">Cigars</span><span class="rwhy">Allocated supply</span></a></div><a class="all" href="/markets">All markets →</a></div>
 <div class="themes-cover" aria-label="Themes covering this market"><div class="k">Themes that cover this market</div><div class="tc"><a href="/provenance">Provenance and verification</a><a href="/custody">Storage, custody and insurance</a><a href="/tax">Tax and legal wrappers</a><a href="/access">Fractional and fund access</a><a href="/exit-depth">Exit depth: who buys when you sell</a><a href="/auction-vs-dealer">Auction or dealer</a><a href="/price-setters">Who sets the price</a></div></div>
 <div class="rp-link"><a href="/watch?add=japanese-whisky">Watch this market →</a><a href="/diligence?m=japanese-whisky">Diligence questions →</a><a href="/decide?m=japanese-whisky">Decision view →</a><a href="/holding?m=japanese-whisky">Grade a holding →</a><a href="/report?market=japanese-whisky">Committee paper →</a><span>Every output carries the as-of date, method version and the not-advice line.</span></div>

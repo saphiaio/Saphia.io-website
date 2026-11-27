@@ -47,7 +47,56 @@ p.lede{margin:12px 0 0;max-width:58ch;font-size:16px;color:#6f6a62;text-wrap:pre
 .tag.be{border-color:#9b4a22;color:#9b4a22}
 .stamp{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:26px;padding-top:16px;border-top:1px solid #ecd6c3;font-size:13px;color:#6f6a62}
 .stamp a{color:#6f6a62;border-bottom:1px solid #ecd6c3}
-.dots{display:inline-flex;gap:5px;vertical-align:middle}.dots i{display:block;width:9px;height:9px;border-radius:50%;border:1px solid #dcc4ae}.dots i.on{background:#a8825a;border-color:#a8825a}
+/* ===== v1.3: one opinion, four measurements ===== */
+.sbar{display:inline-flex;gap:3px;vertical-align:middle}
+.sbar i{display:block;width:26px;height:10px;border:1px solid #7d5f3f;box-sizing:border-box}
+.sbar i.on{background:#7d5f3f}
+.sbar.sm i{width:16px;height:8px}
+.ladder{display:flex;gap:4px}
+.rung{flex:1;padding:8px 2px;white-space:nowrap;border:1px solid #e3d3c2;text-align:center;font-size:11px;line-height:1.3;color:#6f6a62;font-family:'Inter',system-ui,sans-serif}
+.rung.on{background:#141412;border-color:#141412;color:#fcede0}
+.skey{display:flex;flex-direction:column;gap:8px;padding:16px 20px;border:1px solid #e3d3c2;background:#fff8f1;font-family:'Inter',system-ui,sans-serif;font-size:12px;line-height:1.4;color:#5f5a52;min-width:260px;max-width:340px}
+.skey .kl{font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.skey .kd{display:flex;justify-content:space-between;gap:12px}
+.skey .kb{display:flex;flex-wrap:wrap;gap:4px 16px;padding-top:8px;border-top:1px solid #eadccd;color:#141412}
+.skey .kb b{font-weight:600}
+.skey.inline{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 18px;max-width:none;min-width:0;padding:10px 14px}
+.skey.inline .kb{padding-top:0;border-top:0}
+.sigma{display:flex;flex-direction:column;gap:12px;padding:20px;background:#fff8f1;border:1px solid #e3d3c2}
+.sigma .sg-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+.sigma .lbl,.meas .lbl{font-family:'Inter',system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5f5a52}
+.sigma .sq{font-size:12px;color:#5f5a52}
+.sigma .sg-g{display:flex;align-items:baseline;gap:14px}
+.sigma .sg-g .g{font-family:'EB Garamond',Georgia,serif;font-size:56px;line-height:.9;color:#7d5f3f}
+.sigma .sg-g .n{font-family:'EB Garamond',Georgia,serif;font-size:26px;line-height:1.1}
+.sigma p{margin:0;font-size:13px;line-height:1.5;color:#3d3a35}
+.meas{display:flex;flex-direction:column;min-width:0}
+.meas .lbl{padding-bottom:6px}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 150px 96px;gap:8px 20px;align-items:center;padding:14px 0;border-top:1px solid #eadccd}
+.mrow:last-child{border-bottom:1px solid #eadccd}
+.mrow .mn{display:flex;flex-direction:column;min-width:0}
+.mrow .ml{font-weight:500;font-size:15px;color:#141412}
+.mrow .mq{font-size:13px;line-height:1.45;color:#5f5a52}
+.mrow .mb{font-size:13px;font-weight:500;color:#141412;white-space:nowrap}
+.mrow .mw{grid-column:1/-1;font-size:13px;line-height:1.5;color:#3d3a35;text-wrap:pretty}
+.meas.tight .mrow{grid-template-columns:minmax(0,1fr) auto auto;gap:6px 12px}.meas.tight .mq{display:none}.meas.tight .mb{min-width:84px;text-align:right}
+@media(max-width:600px){
+  .sbar i{width:20px;height:9px}
+  .rung{padding:6px 0}.rung .rl{display:none}
+  .sigma{padding:16px;gap:10px}.sigma .sg-g .g{font-size:44px}.sigma .sg-g .n{font-size:22px}
+  .mrow{grid-template-columns:minmax(0,1fr) auto auto;gap:6px 8px}
+  .mrow .mq{display:none}.mrow .mb{font-size:12px;min-width:76px;text-align:right}.mrow .mw{font-size:12.5px}
+  .skey{max-width:none}
+}
+@media print{
+  .sbar i,.rung{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .skey{break-inside:avoid}
+}
+.sstrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px;margin-top:16px;padding:14px 0;border-top:1px solid #ecd6c3;border-bottom:1px solid #ecd6c3;font-size:13px}
+.sstrip>div{display:flex;flex-direction:column;gap:6px;min-width:0}.sstrip .sl{font-weight:500}.sstrip .sb{font-weight:500;font-size:12.5px}
+.sgl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:10px}.sgl .ladder{flex:1;min-width:260px;max-width:480px}.sgl .rung{padding:5px 2px;white-space:nowrap}
+.skey.inline{margin-top:14px}
+@media(max-width:760px){.sstrip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.row,.entry{grid-template-columns:1fr;gap:4px}}
 @media print{nav.top,footer.ft,.noprint{display:none !important}body{background:#fff}.wrap{max-width:none;padding:0}}
 .qs{padding:22px 0;border-bottom:1px solid #ecd6c3}.qs h2{font-size:24px;margin-bottom:8px}.qs ol,.qs ul{margin:0;padding-left:22px;font-size:15.5px;line-height:1.55}.qs li{margin:0 0 8px;text-wrap:pretty;max-width:70ch}.flags li::marker{color:#9b4a22}
@@ -62,15 +111,15 @@ p.lede{margin:12px 0 0;max-width:58ch;font-size:16px;color:#6f6a62;text-wrap:pre
 <footer class="ft"><div class="fl"><span class="mark">ΣΟΦΙΑ</span><span>© 2026 Saphia Intelligence</span></div><div class="fr"><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a></div></footer>
 </div>
 <script>
-var $=function(id){return document.getElementById(id);};var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};var dots=function(n){var h='<span class="dots" role="img" aria-label="'+n+' of 5">';for(var i=1;i<=5;i++)h+='<i class="'+(i<=n?'on':'')+'"></i>';return h+'</span>';};var row=function(r,th){var t=r.themeRows&&r.themeRows[th];return t&&t.rows[0]?t.rows[0].cells:null;};function loadData(cb,err){if(window.SAPHIA_MARKETS){cb(window.SAPHIA_MARKETS);return;}var tries=['markets-data.js','/markets-data.js'];(function next(i){if(i>=tries.length){var fj=['/data/markets.json','data/markets.json'];(function nj(k){if(k>=fj.length){err&&err();return;}fetch(fj[k],{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(cb).catch(function(){nj(k+1);});})(0);return;}var s=document.createElement('script');s.src=tries[i];s.onload=function(){if(window.SAPHIA_MARKETS)cb(window.SAPHIA_MARKETS);else next(i+1);};s.onerror=function(){next(i+1);};document.head.appendChild(s);})(0);}var LABEL={1:'No route',2:'Restricted',3:'Specialist',4:'Accessible',5:'Institutional'};
+var $=function(id){return document.getElementById(id);};var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};var AX=['ease_of_sale','proof','open_price','scarcity'],AXN={ease_of_sale:'Ease of sale',proof:'Proof',open_price:'Open price',scarcity:'Scarcity'},AXQ={ease_of_sale:'How fast, and how cheaply, can a standard unit be sold?',proof:'Can you show what it is, and that it is yours?',open_price:'Is the price set by many hands, or by a few?',scarcity:'Can more be made if the price rises?'},SIGL={1:'No route',2:'Restricted',3:'Specialist',4:'Accessible',5:'Institutional'};var bandOf=function(n){return n<=2?'Weak':n===3?'Moderate':'Strong';};var bar=function(n,label,sm,noband){var h='<span class="sbar'+(sm?' sm':'')+'" role="img" aria-label="'+label+', '+n+' of 5'+(noband?'':', '+bandOf(n))+'">';for(var i=1;i<=5;i++)h+='<i'+(i<=n?' class="on"':'')+'></i>';return h+'</span>';};var ladder=function(g){var h='<div class="ladder" role="img" aria-label="\u03a3'+g+' of 5, '+SIGL[g]+'">';for(var k=1;k<=5;k++)h+='<span class="rung'+(k===g?' on':'')+'">\u03a3'+k+'<span class="rl"> '+SIGL[k]+'</span></span>';return h+'</div>';};var meas=function(r,k){var x=r.axes[k],e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};return '<div class="mrow"><div class="mn"><span class="ml">'+AXN[k]+'</span><span class="mq">'+AXQ[k]+'</span></div>'+bar(x.s,AXN[k])+'<span class="mb">'+x.s+' \u00b7 '+x.band+'</span><span class="mw">'+e(x.reason)+'</span></div>';};var skey=function(inline){return '<div class="skey'+(inline?' inline':'')+'" role="note" aria-label="How to read the scores"><span class="kl">Reading a bar</span><span class="sbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="kd"><span>\u2190 Harder to hold</span><span>Easier to hold \u2192</span></span><span class="kb"><span><b>1\u20132</b> Weak</span><span><b>3</b> Moderate</span><span><b>4\u20135</b> Strong</span></span></div>';};var strip=function(r){return '<div class="sstrip">'+AX.map(function(k){var x=r.axes[k];return '<div><span class="sl">'+AXN[k]+'</span>'+bar(x.s,AXN[k])+'<span class="sb">'+x.s+' \u00b7 '+x.band+'</span></div>';}).join('')+'</div>';};var row=function(r,th){var t=r.themeRows&&r.themeRows[th];return t&&t.rows[0]?t.rows[0].cells:null;};function loadData(cb,err){if(window.SAPHIA_MARKETS){cb(window.SAPHIA_MARKETS);return;}var tries=['markets-data.js','/markets-data.js'];(function next(i){if(i>=tries.length){var fj=['/data/markets.json','data/markets.json'];(function nj(k){if(k>=fj.length){err&&err();return;}fetch(fj[k],{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(cb).catch(function(){nj(k+1);});})(0);return;}var s=document.createElement('script');s.src=tries[i];s.onload=function(){if(window.SAPHIA_MARKETS)cb(window.SAPHIA_MARKETS);else next(i+1);};s.onerror=function(){next(i+1);};document.head.appendChild(s);})(0);}var LABEL={1:'No route',2:'Restricted',3:'Specialist',4:'Accessible',5:'Institutional'};
 function questions(r){var p=row(r,'provenance')||{},c=row(r,'custody')||{},e=row(r,'exit-depth')||{},a=row(r,'auction-vs-dealer')||{},t=row(r,'tax')||{},ps=row(r,'price-setters')||{},ac=row(r,'access')||{};
  var seller=['What exactly is being sold: '+(t.Form?'the legal form here is '+t.Form.toLowerCase()+'. Which part of that is on offer?':'the object, a share of it, a claim on it, or a wrapper?'),'Who verified it, and can I see the document? '+(p.Verifier?'In this market that is: '+p.Verifier+'.':''),(p.Claim&&p.Claim!=='—'?'The claim most often wrong in this market is "'+p.Claim+'". What evidence supports it for this piece?':'What evidence supports the stated origin, grade or attribution?'),'Who has owned it before, and is there a gap in the chain?','Is the price a transaction price or a list price? '+(ps.Who?'The reference in this market: '+ps.Who+'.':'')+(ps.Regime?' Regime: '+ps.Regime+'.':''),'If I wanted to sell this back next month, to whom, and at what discount to today\'s price?'];
  var dealer=['Are you acting as agent or as principal? '+(a.Config?'Typical here: '+a.Config+'.':''),'What is the all-in cost on both sides? '+(a.Cost?'Published range: '+a.Cost+'.':''),'How often does this door open? '+(e.Open?'The brief records: '+e.Open+'.':''),'What is your bid today for a comparable piece, and what did the last three actually clear at?','Which claims will you put in writing, and what is the remedy if one proves false?','Are you paid by anyone other than me on this transaction?'];
  var cust=['Where exactly will it be held, and in whose name? '+(c.Where?'Expected: '+c.Where+'.':''),'What does custody fail on here? '+(c.Fails?'The brief records: '+c.Fails:'')+'. How do you guard against that?','What is the annual running cost, all in? '+(c.Cost?'Published range: '+c.Cost+'.':''),'Is the holding segregated and identifiable, or pooled?','Who insures it, at what agreed value, and who sets that value?','How is release authorised, and how long does it take?'];
- var flags=[];if(r.axes.provenance.s>=4)flags.push('Provenance risk is '+r.axes.provenance.band.toLowerCase()+' ('+r.axes.provenance.s+'/5): treat every undocumented claim as unverified.');if(r.axes.liquidity.s<=2)flags.push('Liquidity is '+r.axes.liquidity.band.toLowerCase()+' ('+r.axes.liquidity.s+'/5): any quoted "market value" is a list price, not a bid.');if(r.axes.concentration.s>=4)flags.push('Concentration is high ('+r.axes.concentration.s+'/5): the price-setter and the seller may be the same party.');if(/None|Counterparty/.test(e.Door||''))flags.push('Exit door is "'+e.Door+'": there is no standing buyer; the route back out is the seller or someone like them.');if(c.Fails)flags.push('Custody fails on: '+c.Fails+'.');if(p.Claim&&p.Claim!=='—')flags.push('Claim most at risk: '+p.Claim+'.');flags.push('Any projected return, yield or "appreciation" figure: the brief carries none, and ΣΟΦΙΑ publishes none.');
+ var flags=[],X=r.axes;if(X.proof.s<=2)flags.push('Proof is weak ('+X.proof.s+' of 5): treat every undocumented claim as unverified.');if(X.ease_of_sale.s<=2)flags.push('Ease of sale is weak ('+X.ease_of_sale.s+' of 5): any quoted "market value" is a list price, not a bid.');if(X.open_price.s<=2)flags.push('Open price is weak ('+X.open_price.s+' of 5): the price-setter and the seller may be the same party.');if(/None|Counterparty/.test(e.Door||''))flags.push('Exit door is "'+e.Door+'": there is no standing buyer; the route back out is the seller or someone like them.');if(c.Fails)flags.push('Custody fails on: '+c.Fails+'.');if(p.Claim&&p.Claim!=='—')flags.push('Claim most at risk: '+p.Claim+'.');flags.push('Any projected return, yield or "appreciation" figure: the brief carries none, and ΣΟΦΙΑ publishes none.');
  return {seller:seller,dealer:dealer,cust:cust,flags:flags};}
 function render(r){var q=questions(r);var sec=function(t,l){return '<section class="qs"><h2>'+t+'</h2><ol>'+l.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></section>';};
- var h='<div class="dh"><div><span class="k">Diligence questions</span><h1 class="pg" style="margin-top:6px">'+esc(r.name)+'</h1><div class="mute" style="font-size:14px;margin-top:6px">'+esc(r.family)+' · Σ'+r.grade+' '+esc(r.label)+' · brief as of '+esc(r.asof)+'</div></div></div>';
+ var h='<div class="dh"><div><span class="k">Diligence questions</span><h1 class="pg" style="margin-top:6px">'+esc(r.name)+'</h1><div class="mute" style="font-size:14px;margin-top:6px">'+esc(r.family)+' · brief as of '+esc(r.asof)+'</div><div class="sgl"><span class="serif" style="font-size:26px;color:#7d5f3f;line-height:1">Σ'+r.grade+'</span><span class="serif" style="font-size:19px">'+esc(r.label)+'</span>'+ladder(r.grade)+'</div></div></div>'+strip(r)+skey(true);
  h+=sec('Ask the seller',q.seller)+sec('Ask the dealer or house',q.dealer)+sec('Ask the custodian',q.cust);
  h+='<section class="qs flags"><h2>Red flags</h2><ul>'+q.flags.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></section>';
  h+='<p class="stamp"><span>Data as of '+esc(r.asof)+'</span><span>Method '+esc(D.method)+'</span><span>saphia.io'+esc(r.url)+'</span><span>Market intelligence and data, not investment advice. Questions are generated from the brief\'s published registers; they are a starting list, not legal or tax advice.</span></p>';
